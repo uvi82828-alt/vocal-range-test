@@ -17,28 +17,7 @@
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  email: 'Email address', message: 'Message', send: 'Send message', sending: 'Sending…', sent: 'Your message has been sent.', sendError: 'Your message could not be sent. Please try again.',
-  skipToContent: 'Skip to content',
-  navigation: 'Main navigation',
-  allow: 'Allow microphone access to begin.',
-  unexpected: 'The microphone could not be started. Check your device and try again.',
-  noNotes: 'No sustained notes detected. Try again and hold a comfortable note.',
-  home: 'Vocal range test',
-  ready: 'Sing comfortably into your microphone.',
-  trace: 'Live pitch trace',
-  span: 'Range',
-  semitones: 'semitones',
-  octaves: 'octaves',
-  startAgain: 'Start test again',
-  recordingReady: 'Your recording is ready',
-  recordingFailure: 'Recording is unavailable, but you can still complete your range test.',
-  manualHelp: 'Choose your lowest and highest notes. Manual results are not microphone measurements.',
-  manualResult: 'Manually entered range', measuredResult: 'Measured range', copyResult: 'Copy result', copied: 'Copied', downloadResult: 'Download result as text', tuning: 'Reference pitch', accidentals: 'Note spelling', sharps: 'Sharps', flats: 'Flats', advanced: 'Pitch settings', hz: 'Hz',
-  manualLow: 'Lowest note',
-  manualHigh: 'Highest note',
-  apply: 'Apply notes',
-
-  start: "Start singing", stop: "Stop test", listening: "Listening — sing a comfortable note", record: "Make a recording (optional)", noRecording: "No recording", yesRecording: "Make a recording", current: "Current note", low: "Lowest sustained note", high: "Highest sustained note", range: "Your vocal range", permission: "Microphone access was denied. Allow microphone access in your browser settings and try again.", missing: "No microphone found. Connect a microphone and try again.", silence: "No clear note detected yet. Check your microphone and sing a steady note.", retry: "Try again", manual: "Enter notes manually", download: "Download recording", menu: "Menu", skip: "Skip to content",
+  // toolStart: "Start",
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
 } satisfies Record<string, string>;
 

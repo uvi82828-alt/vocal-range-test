@@ -5,8 +5,10 @@
     "/images/singing-room.png",
     "/images/singing.png",
     "/images/vision-manifest.json",
-    "/images/entities/saved-results-per-month.svg",
-    "/images/entities/compare-latest-saved-results.svg"
+    "/images/entities/live-pitch-detection-and-full-range-result.svg",
+    "/images/entities/optional-recording.svg",
+    "/images/entities/saved-results-and-comparison.svg",
+    "/images/entities/account-checkout-cancellation-refunds.svg"
   ],
   "missing": []
 }

@@ -1,145 +1,129 @@
 {
-  "title": "Vocal Range Test Pricing | Free and Progress",
-  "description": "See Vocal Range Test pricing for free live tests and the upcoming Progress plan.",
+  "title": "Vocal Range Test Pricing: Free Test and Progress Plan",
+  "description": "Compare the free live vocal range test with Progress, a monthly plan for saving and comparing results. Core testing and optional recording remain free.",
   "h1": "Vocal Range Test Pricing",
-  "heroText": "Take a free vocal range test without an account. Progress is coming soon.",
+  "heroText": "The free plan is for anyone who wants to test a range now. Progress is for regular singers who want to keep and compare saved results. Paid saving is not currently available; this page describes the planned offer, not an active purchase.",
   "ctas": [
     {
-      "label": "Start a free test",
+      "label": "Run a free range test",
       "href": "/",
-      "primary": false
+      "primary": true
     }
   ],
   "sections": [
     {
       "id": "plans",
-      "title": "Choose your plan",
-      "body": "The free test is available now. Progress is coming soon.",
+      "title": "Plans for singers",
+      "body": "The live test is free to use, and the planned Progress offer is for people who want to compare their results over time.",
       "items": [
         {
-          "title": "Free — for occasional singers",
-          "body": "$0. Complete live tests and optional playable recordings on your device; no account required."
+          "title": "Free",
+          "body": "$0. Complete live tests with lowest note, highest note, and range, plus optional recording and replay. No account or payment is required for current testing. The test runs in your browser."
         },
         {
-          "title": "Progress — coming soon",
-          "body": "Planned for regular practice. Not available for purchase yet."
+          "title": "Progress — planned, not available",
+          "body": "Planned price: $5 per month. The proposed offer would save up to 30 results per month and compare your two latest saved results. Purchasing, accounts, and saved-result storage are not enabled; no checkout is available."
         }
       ]
     },
     {
       "id": "comparison",
-      "title": "Compare plans",
-      "body": "Progress features are planned; the free test works without an account.",
+      "title": "What is available now",
+      "body": "Only the free live test is available in the current product. The following distinction describes present access versus a proposed paid service.",
       "table": {
-        "caption": "Plan comparison",
+        "caption": "Current product and deferred proposal",
         "columns": [
           "Feature",
           "Free",
-          "Progress (coming soon)"
+          "Progress"
         ],
         "rows": [
           {
             "cells": [
-              "Saved results per month",
-              "0",
-              "30"
+              "Live pitch detection and full range result",
+              "Available",
+              "Not needed; core test remains free"
             ],
-            "recordKey": "saved-results-per-month",
-            "observedAt": "2026-12-04T13:35:14.893Z"
+            "recordKey": "live-pitch-detection-and-full-range-result",
+            "evidenceRefs": [
+              "ev_049"
+            ],
+            "observedAt": "2026-12-04T13:35:14.893Z",
+            "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API"
           },
           {
             "cells": [
-              "Compare latest saved results",
-              "Not included",
-              "Planned"
+              "Optional recording",
+              "Available",
+              "Not needed; recording remains free"
             ],
-            "recordKey": "compare-latest-saved-results",
-            "observedAt": "2026-12-04T13:35:14.893Z"
+            "recordKey": "optional-recording",
+            "evidenceRefs": [
+              "ev_050"
+            ],
+            "observedAt": "2026-12-04T13:35:14.893Z",
+            "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder"
+          },
+          {
+            "cells": [
+              "Saved results and comparison",
+              "Not available",
+              "Deferred; planned up to 30 saved results monthly"
+            ],
+            "recordKey": "saved-results-and-comparison",
+            "evidenceRefs": [
+              "ev_053"
+            ],
+            "observedAt": "2026-12-04T13:35:14.893Z",
+            "sourceUrl": "https://singingcarrots.com/first-singing-lesson/from-test?entry=range"
+          },
+          {
+            "cells": [
+              "Account, checkout, cancellation, refunds",
+              "Not enabled",
+              "No current terms or checkout"
+            ],
+            "recordKey": "account-checkout-cancellation-refunds",
+            "evidenceRefs": [
+              "ev_061"
+            ],
+            "observedAt": "2026-12-04T13:35:14.893Z",
+            "sourceUrl": "https://singingcarrots.com/first-singing-lesson/from-test?entry=range"
           }
         ],
         "lastCheckedAt": "2026-12-04T13:35:14.893Z"
       }
-    },
-    {
-      "id": "faq",
-      "title": "Billing questions",
-      "body": "The test is free, and paid plans are not available yet."
     }
   ],
   "faq": [
     {
-      "question": "How does billing work?",
-      "answer": "The test is free and does not require payment. Progress is coming soon; its billing terms will be published before purchase is available. See the [subscription terms](/terms/) for more information."
+      "question": "Can I buy Progress now?",
+      "answer": "No. Paid saving, accounts, and checkout are not active. Use the free live test without signing in."
     },
     {
-      "question": "How do I cancel?",
-      "answer": "There is no subscription to cancel while the test is free. If Progress becomes available, cancellation details will be published before purchase. Your free test remains available."
+      "question": "When will Progress launch?",
+      "answer": "There is no confirmed launch date. The feature remains deferred until its storage, account, payment, privacy, cancellation, and refund terms are ready."
     },
     {
-      "question": "Can I request a refund?",
-      "answer": "There are currently no paid plans to refund. For questions, use the [contact form](/contact/). Review the [refund and cancellation policy](/refund/) for more information."
-    },
-    {
-      "question": "What happens to my audio?",
-      "answer": "The test runs on your device. Optional recordings remain on your device unless you choose to save or share them. Read the [privacy policy](/privacy/) for how information is handled."
+      "question": "Will I be charged automatically?",
+      "answer": "No purchase or recurring billing is available on this site now."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@graph": [
+    "@type": "BreadcrumbList",
+    "itemListElement": [
       {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Vocal Range Test",
-            "item": "https://site.example/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Pricing",
-            "item": "https://site.example/pricing/"
-          }
-        ]
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
       },
       {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How does billing work?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The test is free and does not require payment. Progress is coming soon; its billing terms will be published before purchase is available. See the subscription terms for more information."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I cancel?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "There is no subscription to cancel while the test is free. If Progress becomes available, cancellation details will be published before purchase. Your free test remains available."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I request a refund?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "There are currently no paid plans to refund. For questions, use the contact form. Review the refund and cancellation policy for more information."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens to my audio?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The test runs on your device. Optional recordings remain on your device unless you choose to save or share them. Read the privacy policy for how information is handled."
-            }
-          }
-        ]
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Pricing",
+        "item": "https://site.example/pricing/"
       }
     ]
   }

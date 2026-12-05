@@ -1,11 +1,11 @@
 {
   "name": "Vocal Range Test",
   "short_name": "Vocal Range Test",
-  "description": "Test your singing range live with optional recording and clear results.",
+  "description": "Test your singing range live in your browser. See your lowest and highest notes, with recording only when you choose.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#edf3f1",
-  "theme_color": "#edf3f1",
+  "background_color": "#111617",
+  "theme_color": "#111617",
   "icons": [
     {
       "src": "/favicon.svg",

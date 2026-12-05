@@ -1,51 +1,58 @@
 {
   "title": "About Vocal Range Test",
-  "description": "Learn how Vocal Range Test measures your singing range and who runs the site.",
+  "description": "Learn what Vocal Range Test does, how pitch results are produced, and who runs the site.",
   "h1": "About Vocal Range Test",
-  "heroText": "A vocal range test helps you discover the lowest and highest notes you can sing steadily. Vocal Range Test listens live in your browser, shows note names as you sing, and gives you a free way to explore your range.",
+  "heroText": "Vocal Range Test is for singers who want a practical picture of the notes their voice reaches. The site is independently run by its owner.",
   "ctas": [
     {
       "label": "Try the vocal range test",
       "href": "/",
       "primary": true
+    },
+    {
+      "label": "Ask a question",
+      "href": "/contact/",
+      "primary": false
     }
   ],
   "sections": [
     {
-      "id": "method",
-      "title": "How it works",
-      "body": "The tool analyzes live microphone input in your browser without a prerecorded file and displays note names as you sing. It calculates your lowest and highest sustained notes and the distance between them in semitones; your browser asks for microphone access on first use."
+      "id": "how-results-work",
+      "title": "How results work",
+      "body": "The browser listens for sung pitches through microphone access and displays the lowest note, highest note, and the span between them. Note names and semitones describe that span; results depend on the sound the device can detect.",
+      "items": [
+        {
+          "title": "Your voice, not a label",
+          "body": "A voice type is a broad singing classification. A measured range alone does not establish a formal voice type."
+        }
+      ]
     },
     {
-      "id": "scope",
-      "title": "What it leaves out",
-      "body": "The result does not assign a voice type or replace a singing teacher's assessment. If you choose recording, a playable recording is produced when the test ends; otherwise, no recording is made."
+      "id": "what-the-site-does",
+      "title": "What the site leaves out",
+      "body": "The test is a pitch-reading tool, not a medical assessment or a vocal coaching session. It does not diagnose a voice condition or prescribe treatment."
     },
     {
-      "id": "owner",
-      "title": "Who runs it",
-      "body": "Vocal Range Test is an independent site run by its owner. Send a question through the [contact form](/contact/)."
+      "id": "who-runs-it",
+      "title": "Who runs Vocal Range Test",
+      "body": "For questions or issue reports, use the [contact form](/contact/). The [privacy information](/privacy/) explains current data handling."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@graph": [
+    "@type": "BreadcrumbList",
+    "itemListElement": [
       {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://site.example/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "About",
-            "item": "https://site.example/about/"
-          }
-        ]
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About",
+        "item": "https://site.example/about/"
       }
     ]
   }

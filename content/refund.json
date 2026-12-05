@@ -1,25 +1,43 @@
 {
-  "title": "Refund Policy — Vocal Range Test",
-  "description": "Refund Policy for Vocal Range Test: data practices, commitments, and how to reach the operator.",
-  "h1": "Refund Policy",
-  "heroText": "This page states the refund policy for Vocal Range Test. Practices change only after this page is updated.",
-  "ctas": [],
+  "title": "Refunds | Vocal Range Test",
+  "description": "Vocal Range Test is currently free to use, with paid plans and purchases not enabled.",
+  "h1": "Vocal Range Test Refunds",
+  "heroText": "Vocal Range Test currently has no enabled paid plan or purchase. No refund policy for purchases is represented as active.",
+  "ctas": [
+    {
+      "label": "Contact the site owner",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
-      "id": "refund",
-      "title": "Refund",
-      "body": "The vocal range test is currently free and no paid plans are available for purchase. If paid plans become available, payments would be taken by a hosted payment provider; this site would not see or store your card details. Prices and any applicable tax would be shown before purchase. A subscription would be billed in advance for the period chosen and renew until cancelled. Cancellation would stop further charges, and access would continue until the end of the period already paid. For a charge within 14 days, if the paid allowance it covers has not been used, you could ask through the site's contact options for a full refund. A period or allowance already used would not be refunded, except where the law requires it. If a fault of ours keeps a paid feature from working, you could ask for a refund in proportion. Nothing here limits your rights under the consumer law of where you live. Billing, cancellation and refund terms will be published before paid plans become available."
+      "id": "current-purchases",
+      "title": "Current purchase status",
+      "body": "The vocal range test is free to use without signing in. Paid plans and checkout are not currently enabled, so this page does not promise refund terms for a purchase."
     },
     {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "id": "questions",
+      "title": "Questions",
+      "body": "If you believe you were charged in connection with this site, include the charge date and any transaction reference in a message through the [contact form](/contact/)."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Refund Policy",
-    "dateModified": "2026-12-04"
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Refunds",
+        "item": "https://site.example/refund/"
+      }
+    ]
   }
 }
