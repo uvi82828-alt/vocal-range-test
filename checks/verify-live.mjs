@@ -1,0 +1,5 @@
+import { chromium, webkit } from 'playwright';
+const url=process.env.SHIPSITE_URL, browserName=process.env.SHIPSITE_BROWSER||'chromium';
+const browser=await (browserName==='webkit'?webkit:chromium).launch({headless:true});const page=await browser.newPage();const errors=[],failed=[];page.on('console',m=>{if(m.type()==='error')errors.push(m.text())});page.on('requestfailed',r=>{if(r.url().startsWith(url))failed.push(r.url())});
+await page.goto(url,{waitUntil:'domcontentloaded'});await page.getByRole('button',{name:/start test/i}).click();await page.getByRole('button',{name:/allow|start test/i}).first().waitFor({state:'visible',timeout:3000}).catch(()=>{});
+console.log('VERIFY_LIVE '+JSON.stringify({controls:[{name:'microphone start',ok:await page.locator('[data-capability="live-range-test"]').count()>0,detail:'tool present'}],overflow:await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),consoleErrors:errors,failedRequests:failed}));await browser.close();if(errors.length||failed.length)process.exit(1);

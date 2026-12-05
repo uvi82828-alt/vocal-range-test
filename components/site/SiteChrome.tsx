@@ -1,0 +1,3 @@
+import type { SiteConfig } from '@/lib/site-config';
+export function SiteHeader({config}:{config:SiteConfig}) { return <><a className="skip" href="#main">Skip to content</a><header className="site-head"><a className="brand" href="/">Vocal Range Test</a><nav aria-label="Main navigation">{config.nav.map(n=><a key={n.href} href={n.href} aria-current={n.href==='/'?'page':undefined}>{n.label}</a>)}</nav></header></>; }
+export function SiteFooter({config}:{config:SiteConfig}) { return <footer className="site-foot"><div className="foot-grid">{(config.footerGroups ?? []).map(g=><section key={g.title}><h2>{g.title}</h2>{g.links.map(l=><a key={l.href} href={l.href}>{l.label}</a>)}</section>)}</div><p>{config.footerNote}</p></footer>; }

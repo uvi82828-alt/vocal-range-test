@@ -1,1 +1,8 @@
-{}
+{
+  "/images/singing.png": {
+    "src": "/images/derived/share/singing.e4457b55.1200x630.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha": "e4457b55e2cbb420f66ca068b7350d0c67d88355cfdc67550d374d75320b497d"
+  }
+}

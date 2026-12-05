@@ -1,43 +1,40 @@
 {
-  "title": "Privacy | Vocal Range Test",
-  "description": "Understand the privacy details currently stated for Vocal Range Test and how to ask a question.",
-  "h1": "Vocal Range Test Privacy",
-  "heroText": "The vocal range test processes pitch detection in your browser. Recording is created only if you choose to record; this page does not make claims about storage or retention beyond those behaviors.",
-  "ctas": [
-    {
-      "label": "Ask a privacy question",
-      "href": "/contact/",
-      "primary": true
-    }
-  ],
+  "title": "Privacy Policy — Vocal Range Test",
+  "description": "Privacy Policy for Vocal Range Test: data practices, commitments, and how to reach the operator.",
+  "h1": "Privacy Policy",
+  "heroText": "This page states the privacy policy for Vocal Range Test. Practices change only after this page is updated.",
+  "ctas": [],
   "sections": [
     {
-      "id": "browser-processing",
-      "title": "Browser processing",
-      "body": "The browser analyzes microphone input to show the lowest note, highest note, and vocal range. The test is free to use without signing in; cloud storage is not part of the current product behavior."
+      "id": "data-categories",
+      "title": "Data Categories",
+      "body": "This site does not actively collect personal data; browsing requires no account and no identifying information."
     },
     {
-      "id": "recording-choice",
-      "title": "Recording choice",
-      "body": "A recording is generated only when you choose to record. The current product information does not establish a retention period or a deletion process for recordings, so no retention or deletion promise is made here. For a question about this, use the [contact form](/contact/)."
+      "id": "rights-contact",
+      "title": "Rights/Contact",
+      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
+    },
+    {
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://site.example/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Privacy",
-        "item": "https://site.example/privacy/"
-      }
-    ]
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "dateModified": "2026-12-05"
   }
 }

@@ -1,0 +1,5 @@
+import type {NativeRouteProps} from './registry';
+import {SiteHeader,SiteFooter} from '@/components/site/SiteChrome';
+import {RangeTool} from './RangeTool';
+import {renderCopy} from './Copy';
+export function HomePage({content,config}:NativeRouteProps){return <><SiteHeader config={config}/><main id="main"><section className="home-hero"><div className="home-copy"><h1>{content.h1}</h1><p>Sing into your microphone and see your notes and range live. Recording is optional.</p></div><RangeTool/></section><article className="content-sections">{content.sections.map(s=><section key={s.id} id={s.id}><h2>{s.title}</h2><p>{renderCopy(s.body)}</p></section>)}{content.faq?.length? <section><h2>Questions about your range</h2>{content.faq.map((item:{question:string;answer:string})=><div key={item.question}><h3>{item.question}</h3><p>{renderCopy(item.answer)}</p></div>)}</section>:null}<section><a className="text-link" href="#range-tool">Start a vocal range test</a></section></article></main><SiteFooter config={config}/></>}
