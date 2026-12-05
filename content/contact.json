@@ -1,6 +1,6 @@
 {
   "title": "Contact Vocal Range Test",
-  "description": "Contact Vocal Range Test about a result, feature, payment or privacy request.",
+  "description": "Contact Vocal Range Test about a result, feature or privacy request.",
   "h1": "Contact Vocal Range Test",
   "heroText": "Use the form on this page to send a message about Vocal Range Test.",
   "ctas": [],
@@ -12,8 +12,8 @@
     },
     {
       "id": "account-privacy",
-      "title": "Billing and privacy",
-      "body": "For a billing question, include the plan and a description of the charge, but do not send payment card details. For a privacy or deletion request, describe the information involved; see the [privacy policy](/privacy/)."
+      "title": "Privacy",
+      "body": "For a privacy or deletion request, describe the information involved; see the [privacy policy](/privacy/)."
     },
     {
       "id": "scope",

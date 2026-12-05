@@ -1,49 +1,41 @@
 {
   "title": "Vocal Range Test Pricing | Free and Progress",
-  "description": "See Vocal Range Test pricing for free live tests and optional saved-result comparisons with Progress.",
+  "description": "See Vocal Range Test pricing for free live tests and the upcoming Progress plan.",
   "h1": "Vocal Range Test Pricing",
-  "heroText": "Choose the plan that fits an occasional singing test or a regular practice routine.",
+  "heroText": "Take a free vocal range test without an account. Progress is coming soon.",
   "ctas": [
     {
       "label": "Start a free test",
       "href": "/",
       "primary": false
-    },
-    {
-      "label": "Save and compare results",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "progress",
-      "provider": "stripe"
     }
   ],
   "sections": [
     {
       "id": "plans",
       "title": "Choose your plan",
-      "body": "Pick the option that suits your practice.",
+      "body": "The free test is available now. Progress is coming soon.",
       "items": [
         {
           "title": "Free — for occasional singers",
-          "body": "$0. Complete live tests and optional playable recordings. Up to 1,000,000 tests per month."
+          "body": "$0. Complete live tests and optional playable recordings on your device; no account required."
         },
         {
-          "title": "Progress — for regular practice",
-          "body": "$5 a month. See how your range changes between tests. Recommended."
+          "title": "Progress — coming soon",
+          "body": "Planned for regular practice. Not available for purchase yet."
         }
       ]
     },
     {
       "id": "comparison",
       "title": "Compare plans",
-      "body": "Choose the features you need.",
+      "body": "The free test is available now; Progress features are planned.",
       "table": {
         "caption": "Plan comparison",
         "columns": [
           "Feature",
           "Free",
-          "Progress"
+          "Progress (coming soon)"
         ],
         "rows": [
           {
@@ -59,7 +51,7 @@
             "cells": [
               "Compare latest saved results",
               "Not included",
-              "Two latest results"
+              "Planned"
             ],
             "recordKey": "compare-latest-saved-results",
             "observedAt": "2026-12-04T13:35:14.893Z"
@@ -71,25 +63,25 @@
     {
       "id": "faq",
       "title": "Billing questions",
-      "body": "Secure checkout. Cancel anytime."
+      "body": "The test is free, and paid plans are not available yet."
     }
   ],
   "faq": [
     {
       "question": "How does billing work?",
-      "answer": "Progress renews monthly until cancelled. Applicable taxes and the total are shown before purchase. See the [subscription terms](/terms/) for the conditions."
+      "answer": "The test is free and does not require payment. Progress is coming soon; its billing terms will be published before purchase is available. See the [subscription terms](/terms/) for more information."
     },
     {
       "question": "How do I cancel?",
-      "answer": "Cancel through billing management to stop renewal. After cancellation, previously saved results remain available to read or delete; new paid saves stop. Your free test remains available."
+      "answer": "There is no subscription to cancel while the test is free. If Progress becomes available, cancellation details will be published before purchase. Your free test remains available."
     },
     {
       "question": "Can I request a refund?",
-      "answer": "You can request a refund through the [contact form](/contact/). Review the [refund and cancellation policy](/refund/) for the applicable terms."
+      "answer": "There are currently no paid plans to refund. For questions, use the [contact form](/contact/). Review the [refund and cancellation policy](/refund/) for more information."
     },
     {
       "question": "What happens to my audio?",
-      "answer": "Saved history contains the numerical results you choose to save, not your recording. Read the [privacy policy](/privacy/) for how information is handled."
+      "answer": "The test runs on your device. Optional recordings remain on your device unless you choose to save or share them. Read the [privacy policy](/privacy/) for how information is handled."
     }
   ],
   "schema": {
@@ -120,7 +112,7 @@
             "name": "How does billing work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Progress renews monthly until cancelled. Applicable taxes and the total are shown before purchase. See the subscription terms for the conditions."
+              "text": "The test is free and does not require payment. Progress is coming soon; its billing terms will be published before purchase is available. See the subscription terms for more information."
             }
           },
           {
@@ -128,7 +120,7 @@
             "name": "How do I cancel?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cancel through billing management to stop renewal. After cancellation, previously saved results remain available to read or delete; new paid saves stop. Your free test remains available."
+              "text": "There is no subscription to cancel while the test is free. If Progress becomes available, cancellation details will be published before purchase. Your free test remains available."
             }
           },
           {
@@ -136,7 +128,7 @@
             "name": "Can I request a refund?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can request a refund through the contact form. Review the refund and cancellation policy for the applicable terms."
+              "text": "There are currently no paid plans to refund. For questions, use the contact form. Review the refund and cancellation policy for more information."
             }
           },
           {
@@ -144,7 +136,7 @@
             "name": "What happens to my audio?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Saved history contains the numerical results you choose to save, not your recording. Read the privacy policy for how information is handled."
+              "text": "The test runs on your device. Optional recordings remain on your device unless you choose to save or share them. Read the privacy policy for how information is handled."
             }
           }
         ]

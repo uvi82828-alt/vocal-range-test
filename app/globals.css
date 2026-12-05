@@ -6,3 +6,5 @@
 /* Keep reading copy at a comfortable measure and make the recording choice recognisable. */
 .content-section p{max-width:70ch}.content-section{display:block}.content-section h2{margin-bottom:20px}.tool select{appearance:none;padding-right:40px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M3 6l5 5 5-5' fill='none' stroke='%23192c31' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center}.tool select:disabled{opacity:.6}
 .result-actions{display:flex;align-items:center;flex-wrap:wrap;gap:20px;margin-top:18px}.result-actions button{background:#e5efec;color:#192c31;border:2px solid #536b6b}.result-actions button:hover{background:#c7ddd7}.result-actions a{display:inline-flex;align-items:center;min-height:44px}.manual select{min-width:100px}
+
+@media(max-width:600px){.table-wrap table{min-width:520px}}
