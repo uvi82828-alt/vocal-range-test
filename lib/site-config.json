@@ -1,0 +1,781 @@
+{
+  "title": "Vocal Range Test",
+  "description": "Test your singing range live with optional recording and clear results.",
+  "brandName": "Vocal Range Test",
+  "domain": "vocal-range-test.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Vocal Range Test | Free Live Singing Range",
+    "description": "Try a free vocal range test. Sing live to see your lowest and highest sustained notes, with optional recording and no sign-up.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Vocal Range Test",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "37204d5ec09354b4c1d1f3f88a1eeeead6f3f4c15e24788080ddb8d33b1329a4",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:1375037eb1b27886347ea2811bd0f557b8ca0bce8c616c6132569a283a953484",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Vocal Range Test Pricing | Free and Progress",
+    "description": "See Vocal Range Test pricing for free live tests and optional saved-result comparisons with Progress.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "3fb4e0878ea864a8f42f1dacaa8609b7fb430af30e429fa6623165e0f083a507",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:09a380dedcc18c498a1c2cd43402ab2e7d5514db80d2cb776ba9a647b941982f",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "About Vocal Range Test",
+    "description": "Learn how Vocal Range Test measures your singing range and who runs the site.",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "About",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/about/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "a67a433aacb559986829a8c6edd7ade6fc368cc859a5e545e173b2ff2a87cfe0",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:266d29e273ef14cbd88cb79ba8b2aab4d6278e5835aa080739992e0880126c1d",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Vocal Range Test",
+    "description": "Contact Vocal Range Test about a result, feature, payment or privacy request.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "10ad2579be7d34b46212bdcb32f44735266d750922cadacb6c89387a3a4c7f4d",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:0143feb61f2e43306f7f76d5e9c2c79e743f7824284e5ef894a5a8c4741a3575",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Vocal Range Test Privacy Policy",
+    "description": "Read how Vocal Range Test handles microphone access, account information and privacy requests.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "d56d84c4b7b610b7b29b0376017323e5a916495bef5f613b9a05f24830c5561e",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:33c6f20876333601952cf2e6c4f1be186d8343e4c6c4e7072244cf2b663ed6c0",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Vocal Range Test Terms of Service",
+    "description": "Read the terms for using Vocal Range Test and its paid plans.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "7d75154ee24132ad7c87255f218493136f344caab870147f9ba9240e061fb29b",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:21050e577ad4adda2e6dc49aa2d3a24d62eb70a88c9809d14f277da59591bb88",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Vocal Range Test | Refund and Cancellation Policy",
+    "description": "Find out how to cancel a paid plan or ask about a refund for Vocal Range Test.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "Refunds",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "fdb6529c826b21de8924e16a0f7b4fb4dc85b7094c9375eea8424fe72f90471c",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:5ed269fed4c391c936a120c2ea6f74e5846da2054c271f903fc99d40bc2c4caa",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  }
+],
+  "nav": [
+  {
+    "label": "Test",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#edf3f1",
+  "surface": "#ffffff",
+  "text": "#192c31",
+  "accent": "#9d2140",
+  "font": "Nunito Sans, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "backgroundTexture": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    ""
+  ],
+  "typeScale": 1.25,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 72,
+  "maxWidth": 1152,
+  "colors": {
+    "background": "#edf3f1",
+    "surface": "#ffffff",
+    "text": "#192c31",
+    "accent": "#9d2140",
+    "secondary": "#91c5bd",
+    "gradient": {
+      "angle": 150,
+      "from": "#e3dadc",
+      "to": "#d5b4bc"
+    },
+    "font": "Nunito Sans, sans-serif",
+    "headingFont": "Manrope, sans-serif"
+  },
+  "variantDefaults": {
+    "tool": "",
+    "primaryButton": "",
+    "secondaryButton": "",
+    "disabledButton": "",
+    "upload": "",
+    "input": "",
+    "select": "",
+    "slider": ""
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1,
+      "section": 1.1
+    },
+    "headingTracking": "-0.02em",
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.8,
+      "distance": 0.8,
+      "ease": "ease-out"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Find the notes you can hold.",
+    "lede": "Sing live to discover your lowest and highest sustained notes, with optional recording."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero"
+      },
+      {
+        "type": "tool",
+        "capability": "live-range"
+      },
+      {
+        "type": "steps",
+        "source": "how-it-works"
+      },
+      {
+        "type": "prose",
+        "source": "results-and-limits"
+      },
+      {
+        "type": "faq",
+        "source": "faq"
+      },
+      {
+        "type": "actions",
+        "source": "start-again"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "cards",
+          "source": "plans"
+        },
+        {
+          "type": "table",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/about/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "method"
+        },
+        {
+          "type": "prose",
+          "source": "scope"
+        },
+        {
+          "type": "prose",
+          "source": "owner"
+        },
+        {
+          "type": "actions"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "actions",
+          "variant": "可工作的支持表单及发送状态"
+        },
+        {
+          "type": "prose",
+          "source": "result-help"
+        },
+        {
+          "type": "prose",
+          "source": "account-privacy"
+        },
+        {
+          "type": "prose",
+          "source": "scope"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "microphone"
+        },
+        {
+          "type": "prose",
+          "source": "account-and-messages"
+        },
+        {
+          "type": "prose",
+          "source": "your-choices"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "using-the-service"
+        },
+        {
+          "type": "prose",
+          "source": "results"
+        },
+        {
+          "type": "prose",
+          "source": "paid-plans"
+        },
+        {
+          "type": "prose",
+          "source": "independence"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "cancellation"
+        },
+        {
+          "type": "prose",
+          "source": "refunds"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "tool",
+          "capability": "live-range"
+        },
+        {
+          "type": "steps",
+          "source": "how-it-works"
+        },
+        {
+          "type": "prose",
+          "source": "results-and-limits"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "source": "start-again"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "live-range",
+    "title": "Vocal range test",
+    "jtbd": "Analyze a live microphone performance to display detected notes, calculate the lowest and highest sustained notes and vocal range, and produce a playable recording only when the visitor selects recording.",
+    "inputs": [
+      {
+        "id": "record",
+        "kind": "select",
+        "label": "Make a recording (optional)",
+        "required": true,
+        "options": [
+          {
+            "value": "off",
+            "label": "No recording"
+          },
+          {
+            "value": "on",
+            "label": "Make a recording"
+          }
+        ]
+      }
+    ],
+    "output": {
+      "label": "Your vocal range",
+      "description": "Live note and pitch trace, followed by sustained lowest and highest notes, octave and semitone span; optional recording player and download only when selected. Distinguish permission denied, absent de"
+    },
+    "acceptance": [
+      {
+        "id": "microphone-start",
+        "given": {
+          "record": "off"
+        },
+        "expect": [],
+        "actions": [
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-status]",
+            "contains": "Listening"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Microphone audio is analyzed on your device and is not uploaded. Recording is off by default and remains in page memory unless downloaded."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Analyze a live microphone performance to display detected notes, calculate the lowest and highest sustained notes and vocal range, and produce a playable recording only when the visitor selects recording."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "2efad5a8e3764867725b28ccf3f71f072067673dde51816a162c10db2cae09af",
+  "assetPlan": [
+  {
+    "path": "/images/singing.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "A woman wearing headphones sings into a microphone.",
+    "source": "https://images.pexels.com/photos/23225007/pexels-photo-23225007.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/woman-in-blue-shirt-and-headphones-singing-with-microphone-23225007/",
+    "license": "pexels-license",
+    "attribution": "Vitaly Gariev via Pexels",
+    "kind": "decorative",
+    "role": "hero-subject",
+    "route": "/",
+    "sectionId": null,
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/practice.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "A woman sings into a microphone in a recording studio.",
+    "source": "https://images.pexels.com/photos/7090868/pexels-photo-7090868.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/woman-singing-in-a-recording-studio-7090868/",
+    "license": "pexels-license",
+    "attribution": "cottonbro studio via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "how-it-works",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/piano.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "Hands playing an electronic keyboard.",
+    "source": "https://images.pexels.com/photos/221569/pexels-photo-221569.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/grayscale-photo-of-person-playing-piano-221569/",
+    "license": "pexels-license",
+    "attribution": "Pixabay via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "results-and-limits",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/singing-room.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "A singer performs with musicians in a rehearsal room.",
+    "source": "https://images.pexels.com/photos/5650956/pexels-photo-5650956.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/music-band-performing-a-song-5650956/",
+    "license": "pexels-license",
+    "attribution": "cottonbro studio via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "faq",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/entities/saved-results-per-month.svg",
+    "subject": "Saved results per month",
+    "purpose": "",
+    "alt": "Saved results per month",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "saved-results-per-month",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/compare-latest-saved-results.svg",
+    "subject": "Compare latest saved results",
+    "purpose": "",
+    "alt": "Compare latest saved results",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "compare-latest-saved-results",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#edf3f1;--surface:#ffffff;--text:#192c31;--accent:#9d2140;--secondary:#91c5bd;--font: 'Nunito Sans',sans-serif;--heading-font:'Manrope',sans-serif}*{box-sizing:border-box}html{color:var(--text);background:var(--background)}body{margin:0;font:16px/1.55 var(--font)}h1,h2,h3{font-family:var(--heading-font);line-height:1.15;text-wrap:balance}p,li{max-width:72ch;text-wrap:pretty}button,input,select,textarea{font:inherit}button{min-height:48px;padding:12px 24px;border:0;border-radius:7px;background:var(--accent);color:#fff;cursor:pointer}button:hover{background:#781830}button:active{background:#5e1025}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #192c31;outline-offset:3px}button:disabled{opacity:.55;cursor:not-allowed}input,select,textarea{border:2px solid #536b6b;border-radius:5px;min-height:44px}input[type=checkbox]{accent-color:#9d2140}a{color:inherit}img{max-width:100%;height:auto}@media(max-width:600px){button{min-height:48px}nav{flex-wrap:wrap}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "live-range"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap"],
+  "ogImage": "/images/singing.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Vocal Range Test",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "About",
+        "href": "/about/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Policies",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Refunds",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "An independent service, not affiliated with ToneGym or Singing Carrots. Results are estimates, not medical advice."
+}

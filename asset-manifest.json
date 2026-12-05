@@ -1,0 +1,12 @@
+{
+  "available": [
+    "/images/piano.png",
+    "/images/practice.png",
+    "/images/singing-room.png",
+    "/images/singing.png",
+    "/images/vision-manifest.json",
+    "/images/entities/saved-results-per-month.svg",
+    "/images/entities/compare-latest-saved-results.svg"
+  ],
+  "missing": []
+}

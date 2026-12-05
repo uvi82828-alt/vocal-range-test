@@ -1,0 +1,4 @@
+'use client';
+import {useState} from 'react';
+import type {UiStrings} from '@/lib/ui-strings';
+export function ContactForm({t}:{t:UiStrings}){const [status,setStatus]=useState('');return <form data-shipsite-contact onSubmit={async e=>{e.preventDefault();setStatus(t.sending);try{const form=new FormData(e.currentTarget);const r=await fetch('/api/contact',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(Object.fromEntries(form))});setStatus(r.ok?t.sent:t.sendError)}catch{setStatus(t.sendError)}}}><label>{t.email}<input name="email" type="email" required /></label><label>{t.message}<textarea name="message" required rows={6}/></label><button className="primary" type="submit">{t.send}</button><p data-shipsite-status role="status" aria-live="polite">{status}</p></form>}

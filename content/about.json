@@ -1,0 +1,52 @@
+{
+  "title": "About Vocal Range Test",
+  "description": "Learn how Vocal Range Test measures your singing range and who runs the site.",
+  "h1": "About Vocal Range Test",
+  "heroText": "Vocal Range Test is for singers who want to explore their range while they sing.",
+  "ctas": [
+    {
+      "label": "Try the vocal range test",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "method",
+      "title": "How it works",
+      "body": "The tool analyzes live microphone input in your browser without a prerecorded file and displays note names as you sing. It calculates your lowest and highest sustained notes and the distance between them in semitones; your browser asks for microphone access on first use."
+    },
+    {
+      "id": "scope",
+      "title": "What it leaves out",
+      "body": "The result does not assign a voice type or replace a singing teacher's assessment. If you choose recording, a playable recording is produced when the test ends; otherwise, no recording is made."
+    },
+    {
+      "id": "owner",
+      "title": "Who runs it",
+      "body": "Vocal Range Test is an independent site run by its owner. Send a question through the [contact form](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About",
+            "item": "https://site.example/about/"
+          }
+        ]
+      }
+    ]
+  }
+}

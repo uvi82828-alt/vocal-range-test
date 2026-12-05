@@ -1,0 +1,16 @@
+{
+  "name": "Vocal Range Test",
+  "short_name": "Vocal Range Test",
+  "description": "Test your singing range live with optional recording and clear results.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#edf3f1",
+  "theme_color": "#edf3f1",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

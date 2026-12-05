@@ -1,0 +1,163 @@
+{
+  "title": "Vocal Range Test | Free Live Singing Range",
+  "description": "Try a free vocal range test. Sing live to see your lowest and highest sustained notes, with optional recording and no sign-up.",
+  "h1": "Vocal Range Test",
+  "heroText": "Find your singing range with a free vocal range test. Sing live into your microphone and see your notes as you go; no pre-recording or account is needed. The complete test is free for up to 1,000,000 tests per month.",
+  "ctas": [
+    {
+      "label": "Test my range",
+      "href": "/#tool",
+      "primary": true
+    },
+    {
+      "label": "Compare plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Your browser asks for microphone access the first time you start. The sound is analyzed on your device, not uploaded.",
+      "steps": [
+        {
+          "title": "Choose whether to record",
+          "body": "Recording is optional and off unless you choose it. If selected, a playable recording is produced after the test; otherwise no recording is made. Temporary recording pieces are cleared when the session ends, is cancelled, or fails. Read the [privacy policy](/privacy/) for details."
+        },
+        {
+          "title": "Sing at a comfortable pitch",
+          "body": "Begin with a note that feels easy. Hold each note steadily, then move gradually down and up without pushing. Pitch detection translates the sound from your microphone into the notes shown while you sing. An [open-source audio analysis guide](https://github.com/ianprime0509/pitchy) describes browser-based pitch detection."
+        },
+        {
+          "title": "Finish and read",
+          "body": "End the session to see your lowest note and highest note from sustained notes, together with your vocal range. If you chose to record, you can listen back to the performance. Browser recording support can vary, as [MDN's recording documentation](https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder) explains."
+        }
+      ]
+    },
+    {
+      "id": "results-and-limits",
+      "title": "Understand your result",
+      "body": "The result is an estimate, not medical advice. Stop if singing hurts.",
+      "items": [
+        {
+          "title": "Read note names",
+          "body": "A note name uses a letter and a number, such as C4. The number identifies its octave, so two notes with the same letter can be at different heights."
+        },
+        {
+          "title": "Understand the span",
+          "body": "Octaves describe distance between pitches; semitones are the smaller steps between adjacent notes on a piano. The distance between your endpoints is a snapshot of this session, not a grade."
+        },
+        {
+          "title": "Treat extremes carefully",
+          "body": "A brief squeak or breath is different from a steady sung pitch. Your comfortable singing range may be narrower than a note reached with effort, so avoid forcing an endpoint."
+        },
+        {
+          "title": "Make comparisons useful",
+          "body": "Try another session under similar conditions if you want a useful point of comparison. A different room, microphone position, fatigue or warm-up can affect what is detected."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions and answers",
+      "body": "Practical answers for a clearer session."
+    },
+    {
+      "id": "start-again",
+      "title": "Ready to sing?",
+      "body": "[Test my range now](/#tool)"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What if the microphone is blocked?",
+      "answer": "Check that your browser and device allow microphone access for this site, then retry. If another application is using the microphone, close it and try again. You may need to revisit your browser's site permissions after denying the request."
+    },
+    {
+      "question": "Why does the displayed note move around?",
+      "answer": "Background noise, a quiet voice or a changing pitch can make the reading less stable. Try a quieter room, sing a clear vowel and hold a comfortable note instead of sliding quickly between pitches. If it still looks wrong, check which microphone your device is using."
+    },
+    {
+      "question": "Does my range determine my voice type?",
+      "answer": "No. Range alone does not settle voice type. Comfortable working range, vocal character and training also matter; a singing teacher can help interpret them. A single test should not be treated as a permanent label."
+    },
+    {
+      "question": "Can I test without a microphone?",
+      "answer": "This live test needs a microphone to hear the notes you sing. If your device has none, use a compatible microphone or another device. A previously recorded file is not required."
+    },
+    {
+      "question": "What if my recording fails?",
+      "answer": "Recording support differs across browsers and devices. Check that your browser is current and try again; if the problem continues, you can still try the live test without recording. Do not assume a playable file exists unless one appears."
+    },
+    {
+      "question": "What should a beginner do with the result?",
+      "answer": "Use it as a starting point for choosing comfortable notes to practise, not a target to force. Revisit it on another day and notice which pitches feel easy to sustain. A teacher can help you choose songs that suit your current voice."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Vocal Range Test",
+        "applicationCategory": "MusicApplication",
+        "operatingSystem": "Web browser",
+        "description": "Live vocal range test with optional recording."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What if the microphone is blocked?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Check that your browser and device allow microphone access for this site, then retry. If another application is using the microphone, close it and try again. You may need to revisit your browser's site permissions after denying the request."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does the displayed note move around?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Background noise, a quiet voice or a changing pitch can make the reading less stable. Try a quieter room, sing a clear vowel and hold a comfortable note instead of sliding quickly between pitches. If it still looks wrong, check which microphone your device is using."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does my range determine my voice type?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Range alone does not settle voice type. Comfortable working range, vocal character and training also matter; a singing teacher can help interpret them. A single test should not be treated as a permanent label."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I test without a microphone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This live test needs a microphone to hear the notes you sing. If your device has none, use a compatible microphone or another device. A previously recorded file is not required."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if my recording fails?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Recording support differs across browsers and devices. Check that your browser is current and try again; if the problem continues, you can still try the live test without recording. Do not assume a playable file exists unless one appears."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should a beginner do with the result?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use it as a starting point for choosing comfortable notes to practise, not a target to force. Revisit it on another day and notice which pitches feel easy to sustain. A teacher can help you choose songs that suit your current voice."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

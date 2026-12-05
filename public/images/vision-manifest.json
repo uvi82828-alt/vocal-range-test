@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-04T10:23:50.901Z",
+  "assets": {
+    "/images/piano.png": {
+      "path": "/images/piano.png",
+      "width": 1880,
+      "height": 1201,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#060606",
+        "#161717",
+        "#363839",
+        "#262728",
+        "#545455"
+      ],
+      "contentDescription": "Black-and-white close-up of hands playing the keys of an electronic keyboard.",
+      "subjectTags": [
+        "hands",
+        "keyboard",
+        "piano",
+        "music",
+        "black and white"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 86,
+      "suitableRoles": [
+        "hero-subject",
+        "atmospheric-background",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-04T10:23:50.901Z",
+      "sourceEtag": "af6361ed441bea6b7de4785cd9bd725f"
+    },
+    "/images/practice.png": {
+      "path": "/images/practice.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#453629",
+        "#161915",
+        "#3b3126",
+        "#493d31",
+        "#564537"
+      ],
+      "contentDescription": "A woman sings into a studio microphone with one arm raised while a keyboard player rehearses behind her.",
+      "subjectTags": [
+        "singer",
+        "microphone",
+        "keyboard",
+        "rehearsal",
+        "studio"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-04T10:23:50.901Z",
+      "sourceEtag": "391c02d367ba6d3727c20b734a4d0108"
+    },
+    "/images/singing-room.png": {
+      "path": "/images/singing-room.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#070707",
+        "#261c17",
+        "#151415",
+        "#120b09",
+        "#695555"
+      ],
+      "contentDescription": "A woman sings into a microphone in a rehearsal room, with a saxophonist, guitarist and drum kit behind her.",
+      "subjectTags": [
+        "singer",
+        "microphone",
+        "band",
+        "rehearsal",
+        "saxophone"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 87,
+      "suitableRoles": [
+        "hero-subject",
+        "atmospheric-background",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-04T10:23:50.901Z",
+      "sourceEtag": "5952f929652c257168f333b9361e201c"
+    },
+    "/images/singing.png": {
+      "path": "/images/singing.png",
+      "width": 1880,
+      "height": 1058,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#7b7978",
+        "#4a474a",
+        "#9d9a96",
+        "#5d5968",
+        "#a7a5a1"
+      ],
+      "contentDescription": "A woman wearing headphones sings into a handheld microphone in a living room.",
+      "subjectTags": [
+        "singer",
+        "headphones",
+        "microphone",
+        "home",
+        "living room"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 89,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-04T10:23:50.901Z",
+      "sourceEtag": "4b26ec230f6757a388388f2c5c909c14"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-04T10:23:50.901Z"
+  }
+}
