@@ -22,6 +22,7 @@ _(none yet)_
 - 2026-12-04 · 首页默认呈现真实麦克风测量，手动输入可随时进入；免费完整结果与两次本地对照，Plus 解锁最多12次对照。 — why: 站长明确要求保留收费但改变实现方式；免费测量和结果不应被付费墙阻断。 (from run_2ad1ddce-5ad)
 
 ## Open issues
+- 2026-12-05 · QA keeps finding: route-1:jtbd-e2e-failed:tool-spec:live-range:sample:microphone-start:acceptance_failed:live-range:microphone-start: "[data-tool-status]" reads "No microphone found. Connect a microphone and try again."  — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_d5333579-edd-infra-qa)
 - 2026-12-05 · QA keeps finding [step.permission]: qa-agent:/: [launch tool] [done D01] The live microphone path fails immediately instead of listening: after clicking “Start singing,” status says “No microphone found. Connect a microp — why: it blocked 5 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 5×] (from run_30abcb2e-230)
 - 2026-12-05 · QA keeps finding: real-use-run:live-range: the tool showed its error state 0.6 s after the start with its inputs, in Chromium — why: it blocked 5 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 5×] (from run_30abcb2e-230)
 - 2026-12-05 · QA keeps finding: real-use-control:live-range:make-a-recording-optional-no-recordingma: the tool showed its error state after the change (the page answered 0 s after the change), in Chromium — why: it blocked 5 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 5×] (from run_30abcb2e-230)
