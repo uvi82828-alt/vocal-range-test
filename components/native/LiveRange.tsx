@@ -5,7 +5,7 @@ import {trackEvent} from '@/lib/events';
 import type {UiStrings} from '@/lib/ui-strings';
 const note=(n:number,flat=false)=>`${(flat?['C','D♭','D','E♭','E','F','G♭','G','A♭','A','B♭','B']:['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'])[((n%12)+12)%12]}${Math.floor(n/12)-1}`;
 export function LiveRange({t}:{t:UiStrings}) {
- const [record,setRecord]=useState('off'),[state,setState]=useState<'idle'|'listening'|'done'|'error'>('idle'),[status,setStatus]=useState(''),[current,setCurrent]=useState<number|null>(null),[bounds,setBounds]=useState<number[]|null>([48,72]),[points,setPoints]=useState<number[]>([]),[audio,setAudio]=useState(''),[low,setLow]=useState(48),[high,setHigh]=useState(72);
+ const [record,setRecord]=useState('off'),[state,setState]=useState<'idle'|'listening'|'done'|'error'>('idle'),[status,setStatus]=useState(''),[current,setCurrent]=useState<number|null>(null),[bounds,setBounds]=useState<number[]|null>(null),[points,setPoints]=useState<number[]>([]),[audio,setAudio]=useState(''),[low,setLow]=useState(48),[high,setHigh]=useState(72);
  const [tuning,setTuning]=useState(440),[flat,setFlat]=useState(false),[manualResult,setManualResult]=useState(false),[copied,setCopied]=useState(false);
  const job=useRef<{start:number,outcome:string,reason:string}|null>(null); const finishJob=(next:string)=>{if(!job.current)return;const j=job.current;job.current=null;trackEvent('tool_job',{outcome:j.outcome,reason:j.reason,ms:Math.round(performance.now()-j.start),lane:'local',next})};
  useEffect(()=>{const leave=()=>finishJob('leave');window.addEventListener('pagehide',leave);return()=>window.removeEventListener('pagehide',leave)},[]);
