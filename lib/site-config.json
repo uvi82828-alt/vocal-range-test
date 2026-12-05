@@ -677,14 +677,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in",
-      "payment_platform"
-    ]
-  },
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -897,5 +889,16 @@
       ]
     }
   ],
-  "footerNote": "Vocal Range Test is an independent site. Results are estimates, not medical advice; stop if singing hurts."
+  "footerNote": "Vocal Range Test is an independent site. Results are estimates, not medical advice; stop if singing hurts.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  },
+  "analyticsTags": {
+    "ga4": "G-2NHJDXE147"
+  }
 }
