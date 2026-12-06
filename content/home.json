@@ -31,7 +31,7 @@
         },
         {
           "title": "If the microphone is unavailable",
-          "body": "Check that your browser and device allow microphone access for this site, then retry. If another application is using it, close that application. You can also try a compatible microphone or another device."
+          "body": "If another application is using the microphone, close it and retry. If you previously denied access, revisit this site's browser permissions before starting again."
         },
         {
           "title": "Listen back after finishing",
