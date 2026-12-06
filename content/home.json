@@ -59,6 +59,48 @@
       ]
     },
     {
+      "id": "what-is-vocal-range",
+      "title": "What is vocal range?",
+      "body": "Vocal range is the distance between the lowest and highest notes a singer can produce. A free vocal range test can help you identify those notes, compare comfortable pitches and choose songs that fit your current voice.",
+      "items": [
+        {
+          "title": "Lowest and highest notes",
+          "body": "Your lowest note is the deepest pitch you can sustain clearly, while your highest note is the highest usable pitch detected during the session. The result is more useful when both notes are sung steadily rather than reached with a quick vocal slide."
+        },
+        {
+          "title": "Range is different from voice type",
+          "body": "Soprano, alto, tenor and bass are broad musical categories, not labels produced by one measurement. Voice type also depends on tone, tessitura, vocal weight and where singing feels comfortable. Use this test as an informative starting point."
+        },
+        {
+          "title": "Comfortable range matters",
+          "body": "A note you can sing once is not always part of your everyday singing range. For practice and song selection, pay attention to the notes that feel relaxed, repeatable and clear across several attempts."
+        }
+      ]
+    },
+    {
+      "id": "vocal-range-practice",
+      "title": "Vocal range practice tips",
+      "body": "Use the result to guide healthy singing practice instead of chasing extreme notes. Consistent warm-ups, good posture and gentle repetition can make your measurements easier to compare over time.",
+      "items": [
+        {
+          "title": "Warm up before testing",
+          "body": "Start with relaxed humming, lip trills or easy five-note patterns. Testing immediately after speaking loudly, singing hard or waking up may produce a narrower or less stable result."
+        },
+        {
+          "title": "Use a quiet microphone setup",
+          "body": "Place the microphone a comfortable distance from your mouth, avoid touching the device and reduce background noise. Room echo, fans and music playback can make pitch detection less reliable."
+        },
+        {
+          "title": "Repeat under similar conditions",
+          "body": "For meaningful comparisons, use the same room, microphone, posture and approximate time of day. Record the date and note whether you were warmed up, tired or recovering from illness."
+        },
+        {
+          "title": "Never force a note",
+          "body": "Stop when your throat feels painful, tight or unusually tired. A vocal range test is a measurement aid, not a reason to push beyond a healthy technique; consult a qualified teacher for persistent concerns."
+        }
+      ]
+    },
+    {
       "id": "faq",
       "title": "Questions and answers",
       "body": "Practical answers for a clearer session."
