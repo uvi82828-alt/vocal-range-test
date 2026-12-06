@@ -36,6 +36,7 @@ const primary = {
   manualResult: 'Manually entered range', measuredResult: 'Measured range', copyResult: 'Copy result', copied: 'Copied', downloadResult: 'Download result as text', tuning: 'Reference pitch', accidentals: 'Note spelling', sharps: 'Sharps', flats: 'Flats', advanced: 'Pitch settings', hz: 'Hz',
   manualLow: 'Lowest note',
   manualHigh: 'Highest note',
+  upgradePrompt: 'Want more ways to practice? Paid options are coming soon. Vocal range testing is free and needs no account.', dismissUpgrade: 'Dismiss upgrade message',
   apply: 'Apply notes',
 
   start: "Start singing", stop: "Stop test", listening: "Listening — sing a comfortable note", record: "Make a recording (optional)", noRecording: "No recording", yesRecording: "Make a recording", current: "Current note", low: "Lowest sustained note", high: "Highest sustained note", range: "Your vocal range", permission: "Microphone access was denied. Allow microphone access in your browser settings and try again.", missing: "No microphone found. Connect a microphone and try again.", silence: "No clear note detected yet. Check your microphone and sing a steady note.", retry: "Try again", manual: "Enter notes manually", download: "Download recording", menu: "Menu", skip: "Skip to content",
