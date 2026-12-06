@@ -42,7 +42,7 @@
       "copyContractRef": "copy:1375037eb1b27886347ea2811bd0f557b8ca0bce8c616c6132569a283a953484",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-04"
+      "lastModified": "2026-12-06"
     },
     {
       "path": "/pricing/",
@@ -749,7 +749,7 @@
     "https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap"
   ],
   "ogImage": "/images/singing.png",
-  "brandLogo": "/favicon.svg",
+  "brandLogo": "/brand/logo.svg",
   "footerGroups": [
     {
       "title": "Product",
@@ -799,6 +799,7 @@
       "payment_platform"
     ]
   },
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-2NHJDXE147"
   }
