@@ -88,7 +88,7 @@
     },
     {
       "question": "Can I test without a microphone?",
-      "answer": "This live test needs a microphone to hear the notes you sing. If your device has none, use a compatible microphone or another device. A previously recorded file is not required."
+      "answer": "This live test needs a microphone to hear the notes you sing. A previously recorded file is not required."
     },
     {
       "question": "What if my recording fails?",
