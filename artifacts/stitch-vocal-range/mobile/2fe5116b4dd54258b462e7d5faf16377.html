@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+
+<html class="light scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vocal Range Test — Browser-Based Acoustic Analyzer</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-tint": "#bb0a46",
+            "on-surface-variant": "#5a4043",
+            "on-surface": "#1b1c1a",
+            "surface-container-high": "#eae8e5",
+            "background": "#fbf9f6",
+            "surface": "#fbf9f6",
+            "inverse-on-surface": "#f2f0ed",
+            "secondary-fixed-dim": "#bacac4",
+            "error-container": "#ffdad6",
+            "surface-bright": "#fbf9f6",
+            "surface-variant": "#e4e2df",
+            "inverse-surface": "#30312f",
+            "surface-dim": "#dbdad7",
+            "secondary-fixed": "#d6e6e0",
+            "outline-variant": "#e2bec1",
+            "on-tertiary-container": "#f6f7ff",
+            "tertiary-fixed": "#d7e3fc",
+            "on-primary": "#ffffff",
+            "tertiary-container": "#667288",
+            "primary-fixed-dim": "#ffb2bb",
+            "on-secondary-fixed": "#101e1b",
+            "on-secondary-fixed-variant": "#3b4a46",
+            "primary-container": "#d62858",
+            "outline": "#8e6f72",
+            "on-primary-container": "#fff4f4",
+            "on-secondary-container": "#596763",
+            "primary": "#b20041",
+            "on-tertiary-fixed-variant": "#3c475b",
+            "surface-container-highest": "#e4e2df",
+            "on-tertiary-fixed": "#101c2e",
+            "tertiary-fixed-dim": "#bbc7df",
+            "on-secondary": "#ffffff",
+            "error": "#ba1a1a",
+            "on-error": "#ffffff",
+            "surface-container": "#efeeeb",
+            "surface-container-low": "#f5f3f0",
+            "inverse-primary": "#ffb2bb",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-fixed-variant": "#910033",
+            "on-error-container": "#93000a",
+            "secondary-container": "#d6e6e0",
+            "primary-fixed": "#ffd9dd",
+            "tertiary": "#4e596e",
+            "on-primary-fixed": "#400012",
+            "on-tertiary": "#ffffff",
+            "on-background": "#1b1c1a",
+            "secondary": "#53615d"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "gutter": "1.5rem",
+            "space-lg": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "margin": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "headline-sm": ["DM Sans"],
+            "label-sm": ["JetBrains Mono"],
+            "label-md": ["JetBrains Mono"],
+            "label-lg": ["JetBrains Mono"],
+            "display-lg-mobile": ["DM Sans"],
+            "body-sm": ["DM Sans"],
+            "body-lg": ["DM Sans"],
+            "display-lg": ["DM Sans"],
+            "headline-lg": ["DM Sans"],
+            "headline-md": ["DM Sans"],
+            "body-md": ["DM Sans"]
+          },
+          "fontSize": {
+            "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "500" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .acoustic-grid {
+      background-image: linear-gradient(to bottom, rgba(16, 30, 27, 0.08) 1px, transparent 1px),
+                        linear-gradient(to right, rgba(16, 30, 27, 0.06) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased overflow-x-hidden">
+<!-- 1. Compact Sticky Header -->
+<header class="bg-surface dark:bg-inverse-surface docked full-width sticky top-0 z-50 border-b border-outline-variant dark:border-outline">
+<div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center w-full">
+<a class="flex items-center gap-2.5 min-h-[44px]" href="#">
+<span class="w-7 h-7 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]" data-icon="graphic_eq">graphic_eq</span>
+</span>
+<span class="text-headline-sm font-headline-sm text-on-surface dark:text-inverse-on-surface tracking-tight">Vocal Range Test</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation menu" class="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface active:scale-95 transition-transform" id="menu-toggle" type="button">
+<span class="material-symbols-outlined" data-icon="menu" id="menu-icon">menu</span>
+</button>
+</div>
+<!-- Mobile Navigation Drawer -->
+<nav class="hidden border-t border-outline-variant bg-surface px-4 py-3" id="mobile-menu">
+<div class="flex flex-col gap-1">
+<a class="min-h-[44px] flex items-center px-3 rounded-lg text-body-md font-body-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" href="#how-it-works">How it works</a>
+<a class="min-h-[44px] flex items-center px-3 rounded-lg text-body-md font-body-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" href="#faq">FAQ</a>
+<a class="min-h-[44px] flex items-center px-3 rounded-lg text-body-md font-body-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" href="#pricing">Pricing</a>
+</div>
+</nav>
+</header>
+<main class="w-full max-w-md mx-auto px-4 pt-6 pb-12 flex flex-col gap-10">
+<!-- 2. Hero & Live Pitch Analyzer (Above the Fold) -->
+<section class="flex flex-col gap-5" id="analyzer">
+<div class="flex flex-col gap-3">
+<div class="inline-flex items-center self-start px-2.5 py-1 rounded-full border border-outline-variant bg-surface-container-lowest">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">BROWSER-BASED ACOUSTIC ANALYZER</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-on-surface">Measure your exact vocal range in seconds.</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Real-time pitch detection powered by local WebAudio. No sign-up or audio uploads required.</p>
+</div>
+<!-- Live Analyzer Card -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 flex flex-col gap-4">
+<!-- Top Bar -->
+<div class="flex items-center justify-between gap-2 pb-3 border-b border-outline-variant">
+<div class="flex flex-col gap-0.5">
+<div class="inline-flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary" id="mic-dot"></span>
+<span class="font-label-sm text-label-sm text-on-surface" id="mic-status">Microphone Ready</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">44.1 kHz · Local WebAudio</span>
+</div>
+<button class="min-h-[44px] px-3 rounded-lg border border-outline-variant bg-surface-container-low flex items-center gap-1.5 font-label-md text-label-md text-on-surface active:scale-95 transition-transform" id="rec-toggle" type="button">
+<span class="w-2 h-2 rounded-full bg-outline" id="rec-indicator"></span>
+<span id="rec-label">Recording Off</span>
+</button>
+</div>
+<!-- Primary Action Button -->
+<button class="w-full min-h-[48px] rounded-xl bg-primary-container text-on-primary-container font-headline-sm text-headline-sm flex items-center justify-center gap-2.5 active:scale-98 transition-all" id="start-test-btn" type="button">
+<span class="w-2.5 h-2.5 rounded-full bg-on-primary-container hidden animate-ping" id="start-pulse"></span>
+<span class="material-symbols-outlined text-[20px]" data-icon="mic">mic</span>
+<span id="start-btn-text">Start test</span>
+</button>
+<!-- Muted Seafoam Waveform Stage -->
+<div class="bg-secondary-container border border-secondary-fixed-dim rounded-xl p-3 flex flex-col gap-2 relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-secondary-fixed">LIVE PITCH WAVEFORM</span>
+<span class="font-label-sm text-label-sm text-on-secondary-fixed-variant" id="waveform-status">Standby · Ready to capture</span>
+</div>
+<div class="relative h-36 w-full flex flex-col justify-between py-2">
+<!-- Horizontal Pitch Grid Lines -->
+<div class="flex items-center gap-2 w-full">
+<span class="font-label-sm text-label-sm text-on-secondary-fixed-variant w-6">C5</span>
+<div class="flex-1 h-px bg-on-secondary-fixed/15"></div>
+</div>
+<div class="flex items-center gap-2 w-full">
+<span class="font-label-sm text-label-sm text-on-secondary-fixed-variant w-6">A3</span>
+<div class="flex-1 h-px bg-on-secondary-fixed/15"></div>
+</div>
+<div class="flex items-center gap-2 w-full">
+<span class="font-label-sm text-label-sm text-on-secondary-fixed-variant w-6">G2</span>
+<div class="flex-1 h-px bg-on-secondary-fixed/15"></div>
+</div>
+<!-- Waveform Trace SVG -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none" id="waveform-svg" preserveaspectratio="none" viewbox="0 0 320 100">
+<path d="M 0 50 Q 40 50, 80 50 T 160 50 T 240 50 T 320 50" fill="none" id="waveform-path" stroke="#101e1b" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<!-- Detected Current Note Readout Card -->
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-3.5 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">DETECTED CURRENT NOTE</span>
+<span class="font-display-lg-mobile text-display-lg-mobile text-on-surface tabular-nums" id="current-note">A3</span>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-lg text-label-lg text-on-surface tabular-nums" id="current-hz">220.0 Hz</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest border border-outline-variant font-label-sm text-label-sm text-on-surface-variant tabular-nums" id="current-cents">Tuning +0 cents</span>
+</div>
+</div>
+<!-- Stacked Result Cards -->
+<div class="flex flex-col gap-2.5">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-3.5 flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Lowest Note</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">G2</span>
+<span class="font-label-md text-label-md text-on-surface-variant tabular-nums">98.0 Hz</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-3.5 flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Highest Note</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">C5</span>
+<span class="font-label-md text-label-md text-on-surface-variant tabular-nums">523.3 Hz</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-3.5 flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Octave Span</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-sm text-headline-sm text-primary">2.4 Octaves</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Baritone / Tenor</span>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="grid grid-cols-2 gap-2.5 pt-1">
+<button class="min-h-[44px] px-3 rounded-xl border border-outline-variant bg-surface text-on-surface font-body-sm text-body-sm font-medium flex items-center justify-center gap-1.5 hover:border-on-surface active:scale-95 transition-all" id="copy-btn" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="content_copy">content_copy</span>
+<span id="copy-text">Copy result</span>
+</button>
+<button class="min-h-[44px] px-3 rounded-xl border border-outline-variant bg-surface text-on-surface font-body-sm text-body-sm font-medium flex items-center justify-center gap-1.5 hover:border-on-surface active:scale-95 transition-all" id="download-btn" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="download">download</span>
+<span>Download</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 3. Stacked 3-Step Workflow ("How it works") -->
+<section class="flex flex-col gap-4" id="how-it-works">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">WORKFLOW</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">How it works</h2>
+</div>
+<div class="flex flex-col gap-3">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 flex items-start gap-3.5">
+<span class="font-label-lg text-label-lg text-primary px-2 py-1 rounded-lg bg-primary-fixed/40 border border-outline-variant">01</span>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Allow microphone &amp; warm up</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Grant browser microphone access. Audio stays 100% on your device.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 flex items-start gap-3.5">
+<span class="font-label-lg text-label-lg text-primary px-2 py-1 rounded-lg bg-primary-fixed/40 border border-outline-variant">02</span>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Sing your lowest &amp; highest comfortable notes</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hold each note steadily for a second so the analyzer locks onto your fundamental pitch.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 flex items-start gap-3.5">
+<span class="font-label-lg text-label-lg text-primary px-2 py-1 rounded-lg bg-primary-fixed/40 border border-outline-variant">03</span>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Get your exact octave span &amp; voice type</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Review your lowest note, highest note, and standard vocal classification.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Compact Voice-Range Interpretation Strip -->
+<section class="flex flex-col gap-4">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">INTERPRETATION</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Reading your vocal range</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Your lowest and highest comfortable notes define your usable octave span, measured in semitones and Hertz.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 flex flex-col gap-3">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">STANDARD VOICE TYPE SPECTRUM</span>
+<div class="flex flex-col divide-y divide-outline-variant/60">
+<!-- Bass -->
+<div class="py-2.5 flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm font-medium text-on-surface">Bass</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">E2 – E4 (82–330 Hz)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container relative overflow-hidden">
+<div class="absolute left-[4%] w-[36%] h-full rounded-full bg-tertiary-container"></div>
+</div>
+</div>
+<!-- Baritone -->
+<div class="py-2.5 flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm font-medium text-on-surface">Baritone</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">A2 – A4 (110–440 Hz)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container relative overflow-hidden">
+<div class="absolute left-[14%] w-[38%] h-full rounded-full bg-primary-container"></div>
+</div>
+</div>
+<!-- Tenor -->
+<div class="py-2.5 flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm font-medium text-on-surface">Tenor</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">C3 – C5 (131–523 Hz)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container relative overflow-hidden">
+<div class="absolute left-[24%] w-[38%] h-full rounded-full bg-tertiary-container"></div>
+</div>
+</div>
+<!-- Alto -->
+<div class="py-2.5 flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm font-medium text-on-surface">Alto</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">F3 – F5 (175–698 Hz)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container relative overflow-hidden">
+<div class="absolute left-[36%] w-[38%] h-full rounded-full bg-tertiary-container"></div>
+</div>
+</div>
+<!-- Mezzo-Soprano -->
+<div class="py-2.5 flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm font-medium text-on-surface">Mezzo-Soprano</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">A3 – A5 (220–880 Hz)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container relative overflow-hidden">
+<div class="absolute left-[46%] w-[38%] h-full rounded-full bg-tertiary-container"></div>
+</div>
+</div>
+<!-- Soprano -->
+<div class="py-2.5 flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm font-medium text-on-surface">Soprano</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">C4 – C6 (262–1047 Hz)</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container relative overflow-hidden">
+<div class="absolute left-[58%] w-[38%] h-full rounded-full bg-tertiary-container"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. FAQ Accordion -->
+<section class="flex flex-col gap-4" id="faq">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">SUPPORT</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Frequently asked questions</h2>
+</div>
+<div class="flex flex-col gap-2.5">
+<!-- Item 1 (Expanded by default) -->
+<div class="faq-item bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+<button class="faq-trigger w-full min-h-[48px] px-4 py-3 flex items-center justify-between text-left gap-3" type="button">
+<span class="font-body-md text-body-md font-medium text-on-surface">Is my microphone audio uploaded or recorded?</span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200 rotate-180" data-icon="expand_more">expand_more</span>
+</button>
+<div class="faq-content px-4 pb-4">
+<p class="font-body-sm text-body-sm text-on-surface-variant">No. All pitch detection runs locally in your browser using the WebAudio API. Zero audio data is ever sent to a server or stored.</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="faq-item bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+<button class="faq-trigger w-full min-h-[48px] px-4 py-3 flex items-center justify-between text-left gap-3" type="button">
+<span class="font-body-md text-body-md font-medium text-on-surface">How accurate is browser-based pitch detection?</span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</button>
+<div class="faq-content hidden px-4 pb-4">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Our autocorrelation algorithm tracks fundamental frequencies within ±1 cent in quiet environments, comparable to dedicated studio tuners.</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="faq-item bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+<button class="faq-trigger w-full min-h-[48px] px-4 py-3 flex items-center justify-between text-left gap-3" type="button">
+<span class="font-body-md text-body-md font-medium text-on-surface">Should I include falsetto or whistle register?</span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200" data-icon="expand_more">expand_more</span>
+</button>
+<div class="faq-content hidden px-4 pb-4">
+<p class="font-body-sm text-body-sm text-on-surface-variant">For standard choir or voice-type classification, measure your comfortable chest and head voice. You can also test your full extended range separately.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Final CTA Section on Muted Seafoam Grid Background -->
+<section class="bg-secondary-container acoustic-grid border border-secondary-fixed-dim rounded-xl p-6 flex flex-col items-center text-center gap-4">
+<h2 class="font-headline-md text-headline-md text-on-secondary-fixed">Ready to find your vocal range?</h2>
+<p class="font-body-sm text-body-sm text-on-secondary-fixed-variant">Jump back to the live analyzer and test your voice in seconds.</p>
+<a class="w-full min-h-[48px] rounded-xl bg-primary-container text-on-primary-container font-headline-sm text-headline-sm flex items-center justify-center gap-2 active:scale-98 transition-all" href="#analyzer">
+<span>Start vocal test</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="arrow_upward">arrow_upward</span>
+</a>
+</section>
+</main>
+<!-- 7. Compact Mobile Footer -->
+<footer class="bg-surface dark:bg-inverse-surface docked full-width border-t border-outline-variant dark:border-outline">
+<div class="max-w-6xl mx-auto px-6 py-8 flex flex-col sm:flex-row justify-between items-center gap-4 w-full">
+<span class="font-body-sm text-body-sm text-on-surface-variant">© 2025 Vocal Range Test</span>
+<div class="flex items-center gap-6">
+<a class="min-h-[44px] flex items-center font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-on-surface dark:hover:text-inverse-on-surface transition-colors duration-150" href="#how-it-works">How it works</a>
+<a class="min-h-[44px] flex items-center font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-on-surface dark:hover:text-inverse-on-surface transition-colors duration-150" href="#faq">FAQ</a>
+<a class="min-h-[44px] flex items-center font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-on-surface dark:hover:text-inverse-on-surface transition-colors duration-150" href="#pricing">Pricing</a>
+</div>
+</div>
+</footer>
+<script>
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuToggle.setAttribute('aria-expanded', String(!isOpen));
+      menuIcon.textContent = isOpen ? 'menu' : 'close';
+    });
+
+    // Close mobile menu on link click
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuIcon.textContent = 'menu';
+      });
+    });
+
+    // Live Analyzer Simulation
+    const startBtn = document.getElementById('start-test-btn');
+    const startBtnText = document.getElementById('start-btn-text');
+    const startPulse = document.getElementById('start-pulse');
+    const recToggle = document.getElementById('rec-toggle');
+    const recLabel = document.getElementById('rec-label');
+    const recIndicator = document.getElementById('rec-indicator');
+    const waveformStatus = document.getElementById('waveform-status');
+    const waveformPath = document.getElementById('waveform-path');
+    const currentNoteEl = document.getElementById('current-note');
+    const currentHzEl = document.getElementById('current-hz');
+    const currentCentsEl = document.getElementById('current-cents');
+
+    let isTesting = false;
+    let waveInterval = null;
+    const sampleNotes = [
+      { note: 'A3', hz: '220.0 Hz', cents: 'Tuning +0 cents' },
+      { note: 'C4', hz: '261.6 Hz', cents: 'Tuning +2 cents' },
+      { note: 'E4', hz: '329.6 Hz', cents: 'Tuning -1 cents' },
+      { note: 'G2', hz: '98.0 Hz', cents: 'Tuning +1 cents' },
+      { note: 'C5', hz: '523.3 Hz', cents: 'Tuning +0 cents' }
+    ];
+    let noteIdx = 0;
+
+    function toggleTest() {
+      isTesting = !isTesting;
+      if (isTesting) {
+        startBtnText.textContent = 'Stop test';
+        startPulse.classList.remove('hidden');
+        recLabel.textContent = 'Recording On';
+        recIndicator.classList.remove('bg-outline');
+        recIndicator.classList.add('bg-primary-container');
+        waveformStatus.textContent = 'Listening · Capturing pitch';
+
+        waveInterval = setInterval(() => {
+          const amp = 12 + Math.random() * 26;
+          const d = `M 0 50 Q 40 ${50 - amp}, 80 50 T 160 50 T 240 50 T 320 50`;
+          waveformPath.setAttribute('d', d);
+          waveformPath.setAttribute('stroke', '#d62858');
+
+          noteIdx = (noteIdx + 1) % sampleNotes.length;
+          currentNoteEl.textContent = sampleNotes[noteIdx].note;
+          currentHzEl.textContent = sampleNotes[noteIdx].hz;
+          currentCentsEl.textContent = sampleNotes[noteIdx].cents;
+        }, 550);
+      } else {
+        startBtnText.textContent = 'Start test';
+        startPulse.classList.add('hidden');
+        recLabel.textContent = 'Recording Off';
+        recIndicator.classList.add('bg-outline');
+        recIndicator.classList.remove('bg-primary-container');
+        waveformStatus.textContent = 'Standby · Ready to capture';
+        clearInterval(waveInterval);
+        waveformPath.setAttribute('d', 'M 0 50 Q 40 50, 80 50 T 160 50 T 240 50 T 320 50');
+        waveformPath.setAttribute('stroke', '#101e1b');
+      }
+    }
+
+    startBtn.addEventListener('click', toggleTest);
+    recToggle.addEventListener('click', toggleTest);
+
+    // Copy Result Feedback
+    const copyBtn = document.getElementById('copy-btn');
+    const copyText = document.getElementById('copy-text');
+    copyBtn.addEventListener('click', () => {
+      const summary = 'Vocal Range Test: G2 (98.0 Hz) – C5 (523.3 Hz) | 2.4 Octaves (Baritone / Tenor)';
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(summary).catch(() => {});
+      }
+      copyText.textContent = 'Copied!';
+      setTimeout(() => {
+        copyText.textContent = 'Copy result';
+      }, 1800);
+    });
+
+    // FAQ Accordion
+    document.querySelectorAll('.faq-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const item = trigger.closest('.faq-item');
+        const content = item.querySelector('.faq-content');
+        const icon = trigger.querySelector('.material-symbols-outlined');
+        const isHidden = content.classList.contains('hidden');
+
+        content.classList.toggle('hidden');
+        icon.classList.toggle('rotate-180', isHidden);
+      });
+    });
+  </script>
+</body></html>
