@@ -3,50 +3,26 @@
   "description": "About the vocal range test: how live pitch detection works, what your range result means, and who runs this free tool.",
   "h1": "About Vocal Range Test",
   "heroText": "Vocal Range Test helps singers explore the notes they can sing comfortably. Sing live into your microphone to see detected notes, then review your lowest and highest sustained notes and the span between them. The core test is free and works in your browser.",
-  "ctas": [
-    {
-      "label": "Try the vocal range test",
-      "href": "/",
-      "primary": true
-    }
-  ],
+  "ctas": [{ "label": "Try the vocal range test", "href": "/", "primary": true }],
   "sections": [
     {
       "id": "method",
       "title": "How the vocal range test works",
-      "body": "The test listens to live microphone input in your browser; you do not need to prepare an audio file. As you sing, it displays detected note names. After you finish, it reports the lowest and highest sustained notes it recognized and the distance between them in semitones. Your browser asks permission to use the microphone the first time."
+      "body": "Use the live test to discover which notes you can sing comfortably. Choose whether to record, allow microphone access, then sing a steady note at the low and high ends of your comfortable range. Detected note names appear as you sing. Finish the session to review the lowest and highest sustained notes recognized and the distance between them in semitones. Your browser requests microphone permission the first time."
     },
     {
       "id": "scope",
-      "title": "What your result tells you",
-      "body": "A vocal range result describes the notes measured during that session. It does not assign a voice type or replace guidance from a singing teacher. You can choose whether to record: when recording is enabled, a playable recording is produced at the end; with recording off, no recording is made."
+      "title": "Read your result in context",
+      "body": "The result reports the notes measured in that session; it is a practical snapshot, not a diagnosis or a voice-type assignment. Range can vary with warm-up, technique, fatigue and the way a note is sustained. Repeat the test when rested and use comfortable notes rather than forcing your voice. It does not replace advice from a qualified singing teacher."
     },
     {
       "id": "owner",
       "title": "About the site",
-      "body": "Vocal Range Test is an independent site run by its owner. The core test is free to use without an account. Send a question through the [contact form](/contact/)."
+      "body": "Vocal Range Test is an independent site run by its owner. The core test is free to use without an account. Recording is optional: when enabled, a playable recording is produced at the end; with recording off, no recording is made. Send a question through the [contact form](/contact/)."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://site.example/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "About",
-            "item": "https://site.example/about/"
-          }
-        ]
-      }
-    ]
+    "@graph": [{ "@type": "BreadcrumbList", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Home", "item": "https://site.example/" }, { "@type": "ListItem", "position": 2, "name": "About", "item": "https://site.example/about/" }] }]
   }
 }
