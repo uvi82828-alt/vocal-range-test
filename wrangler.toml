@@ -2,6 +2,7 @@ name = "shipsite-site-prj-15b1b29d-92f-vocal-range-tes"
 main = "worker.mjs"
 compatibility_date = "2026-07-01"
 compatibility_flags = ["nodejs_compat"]
+account_id = "6618a19036fe38efc763ff042df29671"
 workers_dev = true
 
 [assets]
