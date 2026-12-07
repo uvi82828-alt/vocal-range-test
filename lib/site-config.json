@@ -802,6 +802,8 @@
   },
   "analyticsTags": {
     "ga4": "G-2NHJDXE147",
+    "clarity": "zp4uku10g7",
+    "gtm": "GTM-5LTCJMKC",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "vocalrangetest.co"
