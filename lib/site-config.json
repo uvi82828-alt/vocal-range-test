@@ -78,12 +78,12 @@
       "contentKey": "about",
       "title": "About Vocal Range Test",
       "description": "Learn how Vocal Range Test measures your singing range and who runs the site.",
-      "index": false,
+      "index": true,
       "canonical": "/about/",
       "navLabel": "About",
       "role": "about",
       "routeArchetype": "article_guide",
-      "indexPolicy": "noindex",
+      "indexPolicy": "index",
       "routeCompositionRequired": true,
       "compositionIdOrTemplateFamily": "route:/about/",
       "coverageMode": "inherited_template",
@@ -801,6 +801,10 @@
     ]
   },
   "analyticsTags": {
-    "ga4": "G-2NHJDXE147"
+    "ga4": "G-2NHJDXE147",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "vocalrangetest.co"
+    }
   }
 }

@@ -8,7 +8,7 @@ One line per entry: `- date · what — why: reason (from where)`.
 An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
 
 ## Owner decisions
-_(none yet)_
+- 2026-12-07 · 每次新增页面前先从 GitHub 拉取最新代码作为源代码基础；页面完成后将更新后的源代码上传到公开 GitHub 仓库。 — owner's words: "每次做新页面前都需要先从GitHub中下载代码更新源代码，做完页面也需要把源代码上传到GitHub公开库中" — why: 保持每次增长页面工作都基于最新仓库代码，并将完成结果同步回公开仓库。 (from dijiang:turn_da499994564f40c28152)
 
 ## Never do
 _(none yet)_
