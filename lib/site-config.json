@@ -42,7 +42,7 @@
       "copyContractRef": "copy:1375037eb1b27886347ea2811bd0f557b8ca0bce8c616c6132569a283a953484",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-06"
+      "lastModified": "2026-12-04"
     },
     {
       "path": "/pricing/",
@@ -749,7 +749,7 @@
     "https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap"
   ],
   "ogImage": "/images/singing.png",
-  "brandLogo": "/brand/logo.svg",
+  "brandLogo": "/favicon.svg",
   "footerGroups": [
     {
       "title": "Product",
@@ -791,7 +791,6 @@
     }
   ],
   "footerNote": "An independent service, not affiliated with ToneGym or Singing Carrots. Results are estimates, not medical advice.",
-  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [

@@ -14,7 +14,6 @@ _(none yet)_
 _(none yet)_
 
 ## Product decisions
-- 2026-12-06 · Keep payment success analytics absent until a real confirmed payment callback/return exists; this site's current payment routes are disabled and not evidence of a successful checkout. — why: Recording checkout_completed on a click or generic redirect would fabricate a purchase; free-first launch explicitly keeps live payments disabled. (from run_88ee0c85-1b8)
 - 2026-12-05 · Maker chose build: Fix the actual homepage controls and mobile layout: provide a real interactive recording opt-in before starting the test, a working Start test action recognized — why: The approved product and existing component own these behaviors; QA identifies concrete frontend defects on the visitor path, not a wrong offer or copy/design decision. The previous repair was restricted to a different microphone-status che (from run_0aff53fa-d09-infra-qa)
 - 2026-12-05 · Maker chose build: Fix the actual homepage visitor path implementation: microphone start must reach a genuine listening state when valid input is available (without faking success — why: The approved PRD and product identity already specify live in-browser microphone analysis, a real listening/error state, and an explicit opt-in recording control; the present failures are missing or broken implementation on route /. QA also (from run_f3dcb6d4-230-infra-qa)
 - 2026-12-05 · Maker chose build: Repair the actual Vocal Range Test visitor path on route /, resolving the source/preview mismatch before patching. Restore a functional live microphone session — why: The approved identity, PRD, parity and tool specification already require live browser pitch detection and optional recording, so this is an implementation defect, not a product-plan problem. QA reproduced two concrete failures: the real mi (from run_a0c7f49f-d06-infra-qa)
@@ -36,4 +35,4 @@ _(none yet)_
 - 2026-12-05 · The microphone repair must be made in the Vocal Range Test source that serves the failing preview, not in an unrelated checkout. — why: The engineer verified the available local root is RemoveGreen while QA tests a separate Vocal Range Test preview; edits in the wrong tree cannot repair the visitor path. (from run_8905be2a-921-infra-qa)
 
 ## Lessons
-- 2026-12-06 · When editing copy JSON, keep unrelated formatting and fields intact; focus edits on only the targeted sentence or paragraph. — why: The previous about-page rewrite reformatted compact JSON structures; minimizing unrelated diff makes review safer. (from run_d641395c-768)
+_(none yet)_
