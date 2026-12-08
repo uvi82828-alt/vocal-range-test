@@ -23,7 +23,7 @@ export function AnalyticsTags() {
     };
     if (tags?.ga4) {
       w.dataLayer = w.dataLayer || [];
-      w.gtag = (...args) => { w.dataLayer!.push(args); };
+      w.gtag = function (...args: unknown[]) { w.dataLayer!.push(args); };
       w.gtag('js', new Date()); w.gtag('config', tags.ga4);
       addScript(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(tags.ga4)}`);
     }

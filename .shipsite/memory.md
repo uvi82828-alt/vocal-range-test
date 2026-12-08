@@ -8,6 +8,7 @@ One line per entry: `- date · what — why: reason (from where)`.
 An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
 
 ## Owner decisions
+- 2026-12-08 · 所有后续自动任务和开发者仅可处理获准的非 UI 范围；若将触及禁止的首页或全局界面范围，必须先停止并等候主人明确确认，不得自行修改、回滚、构建或部署。 — owner's words: "请把以下规则作为 Vocal Range Test 后续自动任务和自动开发者的长期工作边界，并明确传达给所有相关自动开发者： 只允许自动任务处理非 UI 内容： - SEO 内页 - 文案和文章 - sitemap、robots、结构化数据 - 数据统计配置 - 后端功能 禁止涉及： - 首页布局 - 首页组件 - 全局 CSS - 颜色、字体、间距 - Header、Footer 和导航 任何自动任务、增长计划、QA 修复或平台自动开发，如果会触及以上禁止范围，必须停止并等待我明确确认；不得自行修改、回滚、构建或部署这些 UI 内容。" — why: 这是该站持续有效的工作边界，后续相关自动开发都应遵守。 (from dijiang:turn_1ba95dd844eb4b2bb852)
 - 2026-12-07 · 每次新增页面前先从 GitHub 拉取最新代码作为源代码基础；页面完成后将更新后的源代码上传到公开 GitHub 仓库。 — owner's words: "每次做新页面前都需要先从GitHub中下载代码更新源代码，做完页面也需要把源代码上传到GitHub公开库中" — why: 保持每次增长页面工作都基于最新仓库代码，并将完成结果同步回公开仓库。 (from dijiang:turn_da499994564f40c28152)
 
 ## Never do
@@ -38,5 +39,6 @@ _(none yet)_
 - 2026-12-05 · The microphone repair must be made in the Vocal Range Test source that serves the failing preview, not in an unrelated checkout. — why: The engineer verified the available local root is RemoveGreen while QA tests a separate Vocal Range Test preview; edits in the wrong tree cannot repair the visitor path. (from run_8905be2a-921-infra-qa)
 
 ## Lessons
+- 2026-12-08 · Guide routes are registered in components/native/registry.tsx and route content in content/*.json; sitemap and static paths are config-driven. — why: The /vocal-range-test/ guide became discoverable and buildable through these existing mechanisms without changing the homepage. (from run_7a35c47b-d1b)
 - 2026-12-08 · The homepage guide is content-driven in content/home.json, while HomePage.tsx owns the tool layout; keep guide improvements in copy unless a proven tool/layout defect requires component changes. — why: The growth-page task asked for richer guidance on / while preserving the existing interactive tool and homepage UI. (from run_c1d8a26a-746)
 - 2026-12-06 · When editing copy JSON, keep unrelated formatting and fields intact; focus edits on only the targeted sentence or paragraph. — why: The previous about-page rewrite reformatted compact JSON structures; minimizing unrelated diff makes review safer. (from run_d641395c-768)
