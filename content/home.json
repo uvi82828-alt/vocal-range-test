@@ -18,20 +18,20 @@
   "sections": [
     {
       "id": "how-it-works",
-      "title": "Start the test right away",
-      "body": "Choose whether to use the microphone and whether to record. The sound is analyzed on your device, not uploaded.",
+      "title": "How to test your vocal range",
+      "body": "Vocal range is the span between the lowest and highest pitches you can produce. Your useful singing range is more than a pair of extremes: notice which notes you can sustain comfortably and clearly. A test is a snapshot, not a grade or a definitive voice-type label. The [National Institute on Deafness and Other Communication Disorders explains how the voice works](https://www.nidcd.nih.gov/health/voice-speech-and-language). For your own estimate, [go to the live vocal range test](#tool), then follow these steps.",
       "steps": [
         {
-          "title": "Upload audio or choose the microphone",
-          "body": "Use the live microphone test when available. Microphone access is requested only when you start. Recording is optional and off unless you choose it; if selected, a playable recording is produced after the test. Temporary recording pieces are cleared when the session ends, is cancelled, or fails. Read the [privacy policy](/privacy/) for details."
+          "title": "Prepare and measure comfortably",
+          "body": "Open the [live test above](#tool). Choose whether you want a recording before you start; recording is off by default. Stand or sit comfortably in a quiet room, keep the microphone a short, consistent distance away, and begin with an easy speaking-to-singing pitch. Warm up gently first if you are about to explore your limits. Never push through strain or pain. Microphone access is requested when you press Start test. Read the [privacy policy](/privacy/) for recording and temporary-data details."
         },
         {
           "title": "Read the live pitch and range result",
-          "body": "Sing a comfortable, steady note and move gradually down or up without pushing. Notes are shown as you sing; end the session to see the lowest and highest sustained notes and your estimated range."
+          "body": "Press Start test and sing a comfortable, steady note. Follow the live note display as you move gradually down, then up, without pushing. Press Stop test when you have explored your comfortable endpoints; the tool shows the lowest and highest detected notes and the distance between them. You can also upload an audio file instead of singing live; it is analyzed on your device. Use Start again to repeat the measurement."
         },
         {
           "title": "If the microphone is unavailable",
-          "body": "If another application is using the microphone, close it and retry. If you previously denied access, revisit this site's browser permissions before starting again."
+          "body": "If another application is using the microphone, close it and retry. If you previously denied access, revisit this site's browser permissions before starting again. You can instead upload a supported recording in the tool; its audio is analyzed on your device."
         },
         {
           "title": "Listen back after finishing",
@@ -50,7 +50,7 @@
         },
         {
           "title": "Understand the span",
-          "body": "Octaves describe distance between pitches; semitones are the smaller steps between adjacent notes on a piano. The distance between your endpoints is a snapshot of this session, not a grade."
+          "body": "The tool reports the distance between your endpoints in octaves and remaining semitones. An octave is the interval from one note to the next note with the same letter name at a higher or lower pitch; a semitone is one adjacent step in the standard twelve-note scale. Treat the total as a snapshot of this session, not a grade."
         },
         {
           "title": "Treat extremes carefully",
