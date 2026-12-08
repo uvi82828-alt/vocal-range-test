@@ -102,6 +102,20 @@
       "lastModified": "2026-12-04"
     },
     {
+      "path": "/vocal-range-test/",
+      "contentKey": "vocal-range-test",
+      "title": "Vocal Range Test Guide | Find and Understand Your Range",
+      "description": "A practical guide to finding your lowest and highest comfortable singing notes, understanding vocal range labels, and using your test result.",
+      "index": true,
+      "canonical": "/vocal-range-test/",
+      "navLabel": "Vocal Range Guide",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Contact Vocal Range Test",
@@ -767,6 +781,10 @@
           "href": "/about/"
         },
         {
+          "label": "Vocal Range Guide",
+          "href": "/vocal-range-test/"
+        },
+        {
           "label": "Contact",
           "href": "/contact/"
         }
@@ -793,10 +811,8 @@
   "footerNote": "An independent service, not affiliated with ToneGym or Singing Carrots. Results are estimates, not medical advice.",
   "attribution": false,
   "freeFirstLaunch": {
-    "reason": "no_domain",
+    "reason": "accounts_missing",
     "deferred": [
-      "own_domain",
-      "google_sign_in",
       "payment_platform"
     ]
   },
