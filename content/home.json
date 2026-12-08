@@ -1,8 +1,8 @@
 {
   "title": "Vocal Range Test | Free Live Singing Range",
   "description": "Try a free vocal range test. Sing live to see your lowest and highest sustained notes, with optional recording and no sign-up.",
-  "h1": "Measure your exact vocal range in seconds.",
-  "heroText": "Sing live and see your notes and vocal range instantly.",
+  "h1": "Vocal Range Test",
+  "heroText": "Find your singing range with a free vocal range test. Start with the live test below, choose whether to record, and view your real-time notes and range result. If microphone access is unavailable, check your browser and device permissions or try a compatible microphone or another device. No account is needed.",
   "ctas": [
     {
       "label": "Test my range",
@@ -18,20 +18,24 @@
   "sections": [
     {
       "id": "how-it-works",
-      "title": "How it works",
-      "body": "Your browser asks for microphone access the first time you start. The sound is analyzed on your device, not uploaded.",
+      "title": "Start the test right away",
+      "body": "Choose whether to use the microphone and whether to record. The sound is analyzed on your device, not uploaded.",
       "steps": [
         {
-          "title": "Choose whether to record",
-          "body": "Recording is optional and off unless you choose it. If selected, a playable recording is produced after the test; otherwise no recording is made. Temporary recording pieces are cleared when the session ends, is cancelled, or fails. Read the [privacy policy](/privacy/) for details."
+          "title": "Upload audio or choose the microphone",
+          "body": "Use the live microphone test when available. Microphone access is requested only when you start. Recording is optional and off unless you choose it; if selected, a playable recording is produced after the test. Temporary recording pieces are cleared when the session ends, is cancelled, or fails. Read the [privacy policy](/privacy/) for details."
         },
         {
-          "title": "Sing at a comfortable pitch",
-          "body": "Begin with a note that feels easy. Hold each note steadily, then move gradually down and up without pushing. Pitch detection translates the sound from your microphone into the notes shown while you sing. An [open-source audio analysis guide](https://github.com/ianprime0509/pitchy) describes browser-based pitch detection."
+          "title": "Read the live pitch and range result",
+          "body": "Sing a comfortable, steady note and move gradually down or up without pushing. Notes are shown as you sing; end the session to see the lowest and highest sustained notes and your estimated range."
         },
         {
-          "title": "Finish and read",
-          "body": "End the session to see your lowest note and highest note from sustained notes, together with your vocal range. If you chose to record, you can listen back to the performance. Browser recording support can vary, as [MDN's recording documentation](https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder) explains."
+          "title": "If the microphone is unavailable",
+          "body": "If another application is using the microphone, close it and retry. If you previously denied access, revisit this site's browser permissions before starting again."
+        },
+        {
+          "title": "Listen back after finishing",
+          "body": "If you chose to record and recording is supported by your browser, you can listen to the playable recording after the test. Without recording, you can still view your test result."
         }
       ]
     },
@@ -59,56 +63,14 @@
       ]
     },
     {
-      "id": "what-is-vocal-range",
-      "title": "What is vocal range?",
-      "body": "Vocal range is the distance between the lowest and highest notes a singer can produce. A free vocal range test can help you identify those notes, compare comfortable pitches and choose songs that fit your current voice.",
-      "items": [
-        {
-          "title": "Lowest and highest notes",
-          "body": "Your lowest note is the deepest pitch you can sustain clearly, while your highest note is the highest usable pitch detected during the session. The result is more useful when both notes are sung steadily rather than reached with a quick vocal slide."
-        },
-        {
-          "title": "Range is different from voice type",
-          "body": "Soprano, alto, tenor and bass are broad musical categories, not labels produced by one measurement. Voice type also depends on tone, tessitura, vocal weight and where singing feels comfortable. Use this test as an informative starting point."
-        },
-        {
-          "title": "Comfortable range matters",
-          "body": "A note you can sing once is not always part of your everyday singing range. For practice and song selection, pay attention to the notes that feel relaxed, repeatable and clear across several attempts."
-        }
-      ]
-    },
-    {
-      "id": "vocal-range-practice",
-      "title": "Vocal range practice tips",
-      "body": "Use the result to guide healthy singing practice instead of chasing extreme notes. Consistent warm-ups, good posture and gentle repetition can make your measurements easier to compare over time.",
-      "items": [
-        {
-          "title": "Warm up before testing",
-          "body": "Start with relaxed humming, lip trills or easy five-note patterns. Testing immediately after speaking loudly, singing hard or waking up may produce a narrower or less stable result."
-        },
-        {
-          "title": "Use a quiet microphone setup",
-          "body": "Place the microphone a comfortable distance from your mouth, avoid touching the device and reduce background noise. Room echo, fans and music playback can make pitch detection less reliable."
-        },
-        {
-          "title": "Repeat under similar conditions",
-          "body": "For meaningful comparisons, use the same room, microphone, posture and approximate time of day. Record the date and note whether you were warmed up, tired or recovering from illness."
-        },
-        {
-          "title": "Never force a note",
-          "body": "Stop when your throat feels painful, tight or unusually tired. A vocal range test is a measurement aid, not a reason to push beyond a healthy technique; consult a qualified teacher for persistent concerns."
-        }
-      ]
-    },
-    {
       "id": "faq",
-      "title": "Questions and answers",
+      "title": "Common questions",
       "body": "Practical answers for a clearer session."
     },
     {
       "id": "start-again",
       "title": "Ready to sing?",
-      "body": "[Test my range now](/#tool)"
+      "body": "[Start the vocal range test](/#tool)"
     }
   ],
   "faq": [
@@ -126,7 +88,7 @@
     },
     {
       "question": "Can I test without a microphone?",
-      "answer": "This live test needs a microphone to hear the notes you sing. If your device has none, use a compatible microphone or another device. A previously recorded file is not required."
+      "answer": "This live test needs a microphone to hear the notes you sing. A previously recorded file is not required."
     },
     {
       "question": "What if my recording fails?",

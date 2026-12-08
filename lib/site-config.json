@@ -2,7 +2,7 @@
   "title": "Vocal Range Test",
   "description": "Test your singing range live with optional recording and clear results.",
   "brandName": "Vocal Range Test",
-  "domain": "vocalrangetest.co",
+  "domain": "vocal-range-test.shipsite-preview.dev",
   "language": "en",
   "locales": [],
   "routes": [
@@ -42,7 +42,7 @@
       "copyContractRef": "copy:1375037eb1b27886347ea2811bd0f557b8ca0bce8c616c6132569a283a953484",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-04"
+      "lastModified": "2026-12-06"
     },
     {
       "path": "/pricing/",
@@ -78,12 +78,12 @@
       "contentKey": "about",
       "title": "About Vocal Range Test",
       "description": "Learn how Vocal Range Test measures your singing range and who runs the site.",
-      "index": false,
+      "index": true,
       "canonical": "/about/",
       "navLabel": "About",
       "role": "about",
       "routeArchetype": "article_guide",
-      "indexPolicy": "noindex",
+      "indexPolicy": "index",
       "routeCompositionRequired": true,
       "compositionIdOrTemplateFamily": "route:/about/",
       "coverageMode": "inherited_template",
@@ -749,7 +749,7 @@
     "https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap"
   ],
   "ogImage": "/images/singing.png",
-  "brandLogo": "/favicon.svg",
+  "brandLogo": "/brand/logo.svg",
   "footerGroups": [
     {
       "title": "Product",
@@ -791,6 +791,7 @@
     }
   ],
   "footerNote": "An independent service, not affiliated with ToneGym or Singing Carrots. Results are estimates, not medical advice.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -800,6 +801,13 @@
     ]
   },
   "analyticsTags": {
-    "ga4": "G-2NHJDXE147"
+    "ga4": "G-2NHJDXE147",
+    "clarity": "zp4uku10g7",
+    "cloudflare": "1e399cad66074dd8b8712f9cb2c8e9c1",
+    "gtm": "GTM-5LTCJMKC",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "vocalrangetest.co"
+    }
   }
 }

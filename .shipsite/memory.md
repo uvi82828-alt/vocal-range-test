@@ -8,12 +8,15 @@ One line per entry: `- date · what — why: reason (from where)`.
 An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
 
 ## Owner decisions
-_(none yet)_
+- 2026-12-07 · 每次新增页面前先从 GitHub 拉取最新代码作为源代码基础；页面完成后将更新后的源代码上传到公开 GitHub 仓库。 — owner's words: "每次做新页面前都需要先从GitHub中下载代码更新源代码，做完页面也需要把源代码上传到GitHub公开库中" — why: 保持每次增长页面工作都基于最新仓库代码，并将完成结果同步回公开仓库。 (from dijiang:turn_da499994564f40c28152)
 
 ## Never do
 _(none yet)_
 
 ## Product decisions
+- 2026-12-07 · Production workers.dev traffic redirects to https://vocalrangetest.co with path and query preserved (301 GET/HEAD, 308 other methods); preview remains on its own hostname. — why: Canonical domain deployment requirement; keep this redirect distinct from preview routing. (from run_46d9f7ac-792)
+- 2026-12-07 · /about/ should emit index,follow in production while preserving homepage UI exactly. — why: The growth plan names /about/ as an indexable inner page; route index fields drive both metadata and PageRenderer robots output, and this can be fixed without touching the homepage. (from run_68a9affb-e9f)
+- 2026-12-06 · Keep payment success analytics absent until a real confirmed payment callback/return exists; this site's current payment routes are disabled and not evidence of a successful checkout. — why: Recording checkout_completed on a click or generic redirect would fabricate a purchase; free-first launch explicitly keeps live payments disabled. (from run_88ee0c85-1b8)
 - 2026-12-05 · Maker chose build: Fix the actual homepage controls and mobile layout: provide a real interactive recording opt-in before starting the test, a working Start test action recognized — why: The approved product and existing component own these behaviors; QA identifies concrete frontend defects on the visitor path, not a wrong offer or copy/design decision. The previous repair was restricted to a different microphone-status che (from run_0aff53fa-d09-infra-qa)
 - 2026-12-05 · Maker chose build: Fix the actual homepage visitor path implementation: microphone start must reach a genuine listening state when valid input is available (without faking success — why: The approved PRD and product identity already specify live in-browser microphone analysis, a real listening/error state, and an explicit opt-in recording control; the present failures are missing or broken implementation on route /. QA also (from run_f3dcb6d4-230-infra-qa)
 - 2026-12-05 · Maker chose build: Repair the actual Vocal Range Test visitor path on route /, resolving the source/preview mismatch before patching. Restore a functional live microphone session — why: The approved identity, PRD, parity and tool specification already require live browser pitch detection and optional recording, so this is an implementation defect, not a product-plan problem. QA reproduced two concrete failures: the real mi (from run_a0c7f49f-d06-infra-qa)
@@ -35,4 +38,4 @@ _(none yet)_
 - 2026-12-05 · The microphone repair must be made in the Vocal Range Test source that serves the failing preview, not in an unrelated checkout. — why: The engineer verified the available local root is RemoveGreen while QA tests a separate Vocal Range Test preview; edits in the wrong tree cannot repair the visitor path. (from run_8905be2a-921-infra-qa)
 
 ## Lessons
-_(none yet)_
+- 2026-12-06 · When editing copy JSON, keep unrelated formatting and fields intact; focus edits on only the targeted sentence or paragraph. — why: The previous about-page rewrite reformatted compact JSON structures; minimizing unrelated diff makes review safer. (from run_d641395c-768)

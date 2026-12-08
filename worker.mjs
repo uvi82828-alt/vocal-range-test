@@ -115,6 +115,16 @@ export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    // Production workers.dev is an alternate hostname, not a visitor-facing
+    // origin. Redirect to the canonical hostname, retaining path and query.
+    const requestUrl = new URL(request.url);
+    if (env.SHIPSITE_ENVIRONMENT !== "preview" && requestUrl.hostname.toLowerCase().endsWith(".workers.dev")) {
+      const canonicalUrl = new URL(requestUrl.toString());
+      canonicalUrl.protocol = "https:";
+      canonicalUrl.hostname = "vocalrangetest.co";
+      canonicalUrl.port = "";
+      return new Response(null, { status: request.method === "GET" || request.method === "HEAD" ? 301 : 308, headers: { Location: canonicalUrl.toString(), "Cache-Control": "public, max-age=3600" } });
+    }
     const apiResponse = await handleApi(request, env);
     const response = apiResponse || await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
