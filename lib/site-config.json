@@ -810,6 +810,7 @@
   ],
   "footerNote": "An independent service, not affiliated with ToneGym or Singing Carrots. Results are estimates, not medical advice.",
   "attribution": false,
+  "contactEmail": "hello@vocalrangetest.co",
   "freeFirstLaunch": {
     "reason": "accounts_missing",
     "deferred": [
