@@ -38,4 +38,5 @@ _(none yet)_
 - 2026-12-05 · The microphone repair must be made in the Vocal Range Test source that serves the failing preview, not in an unrelated checkout. — why: The engineer verified the available local root is RemoveGreen while QA tests a separate Vocal Range Test preview; edits in the wrong tree cannot repair the visitor path. (from run_8905be2a-921-infra-qa)
 
 ## Lessons
+- 2026-12-08 · The homepage guide is content-driven in content/home.json, while HomePage.tsx owns the tool layout; keep guide improvements in copy unless a proven tool/layout defect requires component changes. — why: The growth-page task asked for richer guidance on / while preserving the existing interactive tool and homepage UI. (from run_c1d8a26a-746)
 - 2026-12-06 · When editing copy JSON, keep unrelated formatting and fields intact; focus edits on only the targeted sentence or paragraph. — why: The previous about-page rewrite reformatted compact JSON structures; minimizing unrelated diff makes review safer. (from run_d641395c-768)
