@@ -1,1 +1,119 @@
-{"title":"Vocal Range Test Guide | Find and Understand Your Range","description":"A practical guide to finding your lowest and highest comfortable singing notes, understanding vocal range labels, and using your test result.","eyebrow":"Singing fundamentals","h1":"How to find your vocal range","heroText":"Your vocal range is the span from the lowest to the highest notes you can sing comfortably. Use the free live vocal range test to explore it, then use this guide to interpret the result and practice safely.","ctas":[{"label":"Try the free vocal range test","href":"/","primary":true},{"label":"Learn about Vocal Range Test","href":"/about/"}],"sections":[{"id":"what-range-means","title":"What a vocal range result tells you","body":"A range result describes the notes you can produce during a particular test. It is not a permanent limit or a complete measure of your singing ability. Sleep, warm-up, hydration, vocal fatigue, room noise, and the way a note is produced can all affect what you reach on a given day. The test estimates pitch from your voice; treat the endpoints as useful observations, not a diagnosis or a reason to force a note.","items":[{"title":"Lowest note","body":"The lowest pitch you can sing clearly and comfortably, rather than a breathy sound you can barely produce."},{"title":"Highest note","body":"The highest pitch you can reach without strain. A brief strained note is not a reliable practice target."},{"title":"Usable range","body":"The notes you can sing with control and repeatability matter more for songs than an extreme endpoint."}]},{"id":"how-to-test","title":"How to test your range comfortably","body":"Choose a quiet place and begin with an easy, familiar pitch. Warm up gently before exploring either end of your range. Sing each note at a comfortable volume; do not push, shout, or keep repeating a note that causes discomfort. Stop if your voice hurts or feels unusually tired. The live test on the homepage listens for pitch as you sing, and you can choose whether to make a recording. For another way to check the result, enter notes manually in the tool.","steps":[{"title":"Start in your speaking-comfort zone","body":"Hum or sing a relaxed note, then move gradually rather than jumping straight to an extreme."},{"title":"Explore down and up in small steps","body":"Keep your tone easy and steady. Note the lowest and highest pitches that remain clear and comfortable."},{"title":"Repeat on another day","body":"A second relaxed test helps distinguish a repeatable range from a one-day result affected by fatigue or conditions."}]},{"id":"reading-result","title":"How to read note names and voice types","body":"Musical note names identify pitches, while octave numbers distinguish the same letter at different heights. If your result includes note names, compare the actual endpoints rather than relying only on a broad voice-type label. Common labels such as soprano, alto, tenor, and bass describe typical vocal classifications, but real voices overlap and do not always fit neatly into one category. Tessitura—the part of the range where singing feels most sustainable—often matters more than the widest span.","items":[{"title":"Use labels as context","body":"Voice-type names are broad guides, not a judgment of skill, identity, or the roles you may sing."},{"title":"Focus on comfortable notes","body":"For choosing repertoire, prioritize the notes you can sing repeatedly with ease and control."}]},{"id":"practice-next","title":"What to do with your result","body":"Save or write down the notes that felt comfortable, then choose music that sits well in that area. If a song repeatedly feels too high or low, try a different key rather than forcing your voice. Gentle, consistent practice can improve coordination, but vocal range develops differently for each singer. For more information about the site and its free browser-based test, visit the About page. Return to the tool whenever you want to check your range again.","items":[{"title":"Explore the free tool","body":"The Vocal Range Test runs in your browser and does not require an account. Start from the homepage to measure live or enter notes manually."},{"title":"Review the site","body":"Read more about the service and how it works on the About page."}]}],"faq":[{"question":"Can my vocal range change?","answer":"Your measured range can vary with warm-up, fatigue, health, and technique. Skill and coordination may develop over time, but do not force notes to chase a wider result."},{"question":"Should I sing as high or low as possible?","answer":"Explore gradually and stop before strain. A comfortable, clear note is more useful than an extreme note produced with discomfort."},{"question":"Does a voice type define my voice?","answer":"No. Voice-type labels summarize common patterns, but ranges overlap and a label cannot capture every singer's timbre, comfort, or repertoire."}]}
+{
+  "title": "Vocal Range Test: Find Your Singing Range Online",
+  "description": "Learn how to find your vocal range, identify your lowest and highest comfortable notes, and understand what your singing range test result means.",
+  "eyebrow": "Singing fundamentals",
+  "h1": "How to find your vocal range",
+  "heroText": "Find your vocal range with a free vocal range test. Measure the lowest and highest notes you can sing comfortably, then use this guide to understand your result and practice safely.",
+  "ctas": [
+    {
+      "label": "Take the free vocal range test",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Learn about Vocal Range Test",
+      "href": "/about/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-range-means",
+      "title": "What a vocal range result tells you",
+      "body": "A range result describes the notes you can produce during a particular test. It is not a permanent limit or a complete measure of your singing ability. Sleep, warm-up, hydration, vocal fatigue, room noise, and the way a note is produced can all affect what you reach on a given day. The test estimates pitch from your voice; treat the endpoints as useful observations, not a diagnosis or a reason to force a note. Take the free vocal range test on the homepage to see your current endpoints; the About page explains how the browser-based test works.",
+      "items": [
+        {
+          "title": "Lowest note",
+          "body": "The lowest pitch you can sing clearly and comfortably, rather than a breathy sound you can barely produce."
+        },
+        {
+          "title": "Highest note",
+          "body": "The highest pitch you can reach without strain. A brief strained note is not a reliable practice target."
+        },
+        {
+          "title": "Usable range",
+          "body": "The notes you can sing with control and repeatability matter more for songs than an extreme endpoint."
+        }
+      ]
+    },
+    {
+      "id": "how-to-test",
+      "title": "How to test your range comfortably",
+      "body": "Choose a quiet place and begin with an easy, familiar pitch. Warm up gently before exploring either end of your range. Sing each note at a comfortable volume; do not push, shout, or keep repeating a note that causes discomfort. Stop if your voice hurts or feels unusually tired. The live test on the homepage listens for pitch as you sing, and you can choose whether to make a recording. For another way to check the result, enter notes manually in the tool. Ready to measure? Open the free vocal range test and choose live singing or manual note entry.",
+      "steps": [
+        {
+          "title": "Start in your speaking-comfort zone",
+          "body": "Hum or sing a relaxed note, then move gradually rather than jumping straight to an extreme."
+        },
+        {
+          "title": "Explore down and up in small steps",
+          "body": "Keep your tone easy and steady. Note the lowest and highest pitches that remain clear and comfortable."
+        },
+        {
+          "title": "Repeat on another day",
+          "body": "A second relaxed test helps distinguish a repeatable range from a one-day result affected by fatigue or conditions."
+        }
+      ]
+    },
+    {
+      "id": "reading-result",
+      "title": "How to read note names and voice types",
+      "body": "Musical note names identify pitches, while octave numbers distinguish the same letter at different heights. If your result includes note names, compare the actual endpoints rather than relying only on a broad voice-type label. Common labels such as soprano, alto, tenor, and bass describe typical vocal classifications, but real voices overlap and do not always fit neatly into one category. Tessitura—the part of the range where singing feels most sustainable—often matters more than the widest span.",
+      "items": [
+        {
+          "title": "Use labels as context",
+          "body": "Voice-type names are broad guides, not a judgment of skill, identity, or the roles you may sing."
+        },
+        {
+          "title": "Focus on comfortable notes",
+          "body": "For choosing repertoire, prioritize the notes you can sing repeatedly with ease and control."
+        }
+      ]
+    },
+    {
+      "id": "practice-next",
+      "title": "What to do with your result",
+      "body": "Save or write down the notes that felt comfortable, then choose music that sits well in that area. If a song repeatedly feels too high or low, try a different key rather than forcing your voice. Gentle, consistent practice can improve coordination, but vocal range develops differently for each singer. For more information about the site and its free browser-based test, visit the About page. Return to the tool whenever you want to check your range again. The free test needs no account; see the pricing page for current plan information.",
+      "items": [
+        {
+          "title": "Explore the free tool",
+          "body": "The Vocal Range Test runs in your browser and does not require an account. Start from the homepage to measure live or enter notes manually."
+        },
+        {
+          "title": "Review the site",
+          "body": "Read more about the service and how it works on the About page."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I find my vocal range?",
+      "answer": "Warm up gently, then sing comfortable notes gradually lower and higher. The free vocal range test listens for pitch in your browser and reports the notes it detects; you can also enter notes manually. Stop if singing causes discomfort."
+    },
+    {
+      "question": "What is a vocal range test?",
+      "answer": "A vocal range test estimates the span between your lowest and highest detected singing pitches. Results are observations from that session, not a diagnosis or a complete measure of singing ability."
+    },
+    {
+      "question": "Can I test my vocal range online for free?",
+      "answer": "Yes. Use the Vocal Range Test homepage for a free browser-based test. No account is required, and recording is optional."
+    },
+    {
+      "question": "Can my vocal range change?",
+      "answer": "Your measured range can vary with warm-up, fatigue, health, and technique. Skill and coordination may develop over time, but do not force notes to chase a wider result."
+    },
+    {
+      "question": "Should I sing as high or low as possible?",
+      "answer": "Explore gradually and stop before strain. A comfortable, clear note is more useful than an extreme note produced with discomfort."
+    },
+    {
+      "question": "Does a voice type define my voice?",
+      "answer": "No. Voice-type labels summarize common patterns, but ranges overlap and a label cannot capture every singer’s timbre, comfort, or repertoire."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": []
+  }
+}
