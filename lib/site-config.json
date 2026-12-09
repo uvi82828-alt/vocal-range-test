@@ -626,9 +626,9 @@
       "Analyze a live microphone performance to display detected notes, calculate the lowest and highest sustained notes and vocal range, and produce a playable recording only when the visitor selects recording."
     ],
     "requiresAuth": true,
-    "requiresBilling": false
+    "requiresBilling": true
   },
-  "publicSalesAllowed": false,
+  "publicSalesAllowed": true,
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -811,12 +811,6 @@
   "footerNote": "An independent service, not affiliated with ToneGym or Singing Carrots. Results are estimates, not medical advice.",
   "attribution": false,
   "contactEmail": "hello@vocalrangetest.co",
-  "freeFirstLaunch": {
-    "reason": "accounts_missing",
-    "deferred": [
-      "payment_platform"
-    ]
-  },
   "analyticsTags": {
     "ga4": "G-2NHJDXE147",
     "clarity": "zp4uku10g7",
