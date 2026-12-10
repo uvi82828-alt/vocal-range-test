@@ -231,11 +231,13 @@ export function siteOrigin(): string {
   return `https://${siteConfig.domain}`;
 }
 
-/** Preview workers.dev builds must never look indexable. Production is the
- *  workflow's explicit NEXT_PUBLIC_BUILD_ENV=production compile, not a
- *  contract-domain heuristic. */
+/** Preview workers.dev builds must never look indexable. Production builds
+ *  are marked by the public build variable; the runtime deployment also
+ *  carries SHIPSITE_ENVIRONMENT=production, so accept that marker when the
+ *  OpenNext/Cloudflare build does not preserve NEXT_PUBLIC_* values. */
 export function isPreviewDeployment(): boolean {
-  return process.env.NEXT_PUBLIC_BUILD_ENV !== "production";
+  const environment = process.env.NEXT_PUBLIC_BUILD_ENV ?? process.env.SHIPSITE_ENVIRONMENT;
+  return environment !== "production";
 }
 
 export function absoluteSiteUrl(path: string): string {
