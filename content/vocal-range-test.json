@@ -19,7 +19,7 @@
     {
       "id": "what-range-means",
       "title": "What a vocal range result tells you",
-      "body": "A range result describes the notes you can produce during a particular test. It is not a permanent limit or a complete measure of your singing ability. Sleep, warm-up, hydration, vocal fatigue, room noise, and the way a note is produced can all affect what you reach on a given day. The test estimates pitch from your voice; treat the endpoints as useful observations, not a diagnosis or a reason to force a note. Take the free vocal range test on the homepage to see your current endpoints; the About page explains how the browser-based test works.",
+      "body": "A range result describes the notes you can produce during a particular test. It is not a permanent limit or a complete measure of your singing ability. Sleep, warm-up, hydration, vocal fatigue, room noise, and the way a note is produced can all affect what you reach on a given day. The test estimates pitch from your voice; treat the endpoints as useful observations, not a diagnosis or a reason to force a note. Treat the lowest and highest detected notes as session endpoints, then check whether they feel repeatable, clear, and comfortable; do not treat a strained extreme as a useful target. Take the free vocal range test on the homepage to see your current endpoints; the About page explains how the browser-based test works.",
       "items": [
         {
           "title": "Lowest note",
@@ -38,7 +38,7 @@
     {
       "id": "how-to-test",
       "title": "How to test your range comfortably",
-      "body": "Choose a quiet place and begin with an easy, familiar pitch. Warm up gently before exploring either end of your range. Sing each note at a comfortable volume; do not push, shout, or keep repeating a note that causes discomfort. Stop if your voice hurts or feels unusually tired. The live test on the homepage listens for pitch as you sing, and you can choose whether to make a recording. For another way to check the result, enter notes manually in the tool. Ready to measure? Open the free vocal range test and choose live singing or manual note entry.",
+      "body": "Choose a quiet place, allow microphone access when your browser asks, and decide whether you want recording; it is optional. Warm up gently, then sing a relaxed note and move gradually lower and higher at a comfortable volume. Hold each note steadily for about two seconds so the live test can identify it. Do not push, shout, or repeat a note that causes discomfort; stop if your voice hurts or feels unusually tired. If you do not have a microphone, use manual note entry instead. Start the free homepage test when you are ready.",
       "steps": [
         {
           "title": "Start in your speaking-comfort zone",
@@ -105,6 +105,10 @@
     {
       "question": "Should I sing as high or low as possible?",
       "answer": "Explore gradually and stop before strain. A comfortable, clear note is more useful than an extreme note produced with discomfort."
+    },
+    {
+      "question": "Why might my test result change between attempts?",
+      "answer": "Pitch detection can vary with room noise, microphone distance, vocal warm-up, and fatigue. Sing one steady note at a time in a quiet room, keep a comfortable distance from the microphone, and compare relaxed results from different days rather than forcing an endpoint."
     },
     {
       "question": "Does a voice type define my voice?",
