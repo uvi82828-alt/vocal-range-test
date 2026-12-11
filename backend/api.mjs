@@ -20,6 +20,19 @@ export async function handleApi(request,env){
  if(path==='/api/pay/return'){if(url.searchParams.get('success')==='1'&&await session(request,env))return redirect(new URL('/account/?payment=return',url));return redirect(new URL('/pricing/?payment=return',url))}
  if(path==='/api/pay/webhook'){const raw=await request.text(),signature=request.headers.get('paypal-transmission-sig')||request.headers.get('payment-signature')||request.headers.get('stripe-signature')||'';const secret=env.PAYMENT_WEBHOOK_SECRET;if(!secret)return json({error:'invalid_signature'},400);try{const key=await crypto.subtle.importKey('raw',new TextEncoder().encode(secret),{name:'HMAC',hash:'SHA-256'},false,['verify']);const encoded=signature.replace(/^sha256=/,'');const sig=Uint8Array.from(atob(encoded),c=>c.charCodeAt(0));if(!await crypto.subtle.verify('HMAC',key,sig,new TextEncoder().encode(raw)))return json({error:'invalid_signature'},400)}catch{return json({error:'invalid_signature'},400)}return json({received:true})}
  if(path==='/api/results'||path.startsWith('/api/results/'))return json({error:'unauthenticated'},401);
+ if(path==='/api/contact'&&request.method==='POST'){
+  if(!env.DB)return json({error:'storage_unavailable'},503);
+  try{
+   const body=await request.json();
+   const name=typeof body?.name==='string'?body.name.trim().slice(0,200):'';
+   const email=typeof body?.email==='string'?body.email.trim().slice(0,320):'';
+   const message=typeof body?.message==='string'?body.message.trim().slice(0,10000):'';
+   if(!name||!/^\S+@\S+\.\S+$/.test(email)||!message)return json({error:'invalid_message'},400);
+   const id=`msg_${Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>b.toString(16).padStart(2,'0')).join('')}`;
+   await env.DB.prepare('INSERT INTO shipsite_contact_messages (id,path,payload,created_at) VALUES (?,?,?,?)').bind(id,'/contact/',JSON.stringify({name,email,message}),new Date().toISOString()).run();
+   return json({ok:true},201);
+  }catch{return json({error:'storage_failed'},500)}
+ }
  if(path==='/api/_site/events'&&request.method==='POST'){
   if(!env.DB){try{const body=await request.json();if(typeof body?.name!=='string'||!body.name.startsWith('tool_'))return json({error:'invalid_event'},400);return json({ok:true,stored:false},202)}catch{return json({error:'invalid_event'},400)}}
   try{
@@ -29,8 +42,9 @@ export async function handleApi(request,env){
    const props=body?.props&&typeof body.props==='object'&&!Array.isArray(body.props)?body.props:{};
    if(!/^[a-z][a-z0-9_]{1,39}$/.test(name)||!eventPath.startsWith('/')||eventPath.length>512)return json({error:'invalid_event'},400);
    const safeProps=JSON.stringify(Object.fromEntries(Object.entries(props).filter(([k,v])=>/^[a-zA-Z0-9_-]{1,64}$/.test(k)&&(typeof v==='string'||typeof v==='number'||typeof v==='boolean')).slice(0,32)));
-   const id=crypto.randomUUID();
-   await env.DB.prepare('INSERT INTO shipsite_events (id,name,path,props,occurred_at,sid) VALUES (?,?,?,?,?,?)').bind(id,name,eventPath,safeProps,new Date().toISOString(),null).run();
+   const id=`evt_${Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>b.toString(16).padStart(2,'0')).join('')}`;
+   const sid=typeof body?.sid==='string'&&/^[0-9a-f]{16}$/.test(body.sid)?body.sid:null;
+   await env.DB.prepare('INSERT INTO shipsite_events (id,name,path,props,occurred_at,sid) VALUES (?,?,?,?,?,?)').bind(id,name,eventPath,safeProps,new Date().toISOString(),sid).run();
    return json({ok:true,stored:true},202);
   }catch{return json({ok:false,stored:false},202)}
   }
