@@ -17,7 +17,7 @@
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  email: 'Email address', message: 'Message', send: 'Send message', sending: 'Sending…', sent: 'Your message has been sent.', sendError: 'Your message could not be sent. Please try again.',
+  name: 'Name', email: 'Email address', message: 'Message', send: 'Send message', sending: 'Sending…', sent: 'Your message has been sent.', sendError: 'Your message could not be sent. Please try again.',
   skipToContent: 'Skip to content',
   navigation: 'Main navigation',
   allow: 'Allow microphone access to begin.',
