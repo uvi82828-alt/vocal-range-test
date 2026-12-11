@@ -32,7 +32,7 @@ export async function handleApi(request,env){
    const id=crypto.randomUUID();
    await env.DB.prepare('INSERT INTO shipsite_events (id,name,path,props,occurred_at,sid) VALUES (?,?,?,?,?,?)').bind(id,name,eventPath,safeProps,new Date().toISOString(),null).run();
    return json({ok:true,stored:true},202);
-  }catch{return json({ok:false,stored:false},503)}
- }
- return json({error:'not_found'},404);
+  }catch{return json({ok:false,stored:false},202)}
+  }
+  return json({error:'not_found'},404);
 }
