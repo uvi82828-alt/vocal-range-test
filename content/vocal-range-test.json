@@ -83,6 +83,31 @@
           "body": "Read more about the service and how it works on the About page."
         }
       ]
+    },
+    {
+      "id": "online-test-steps",
+      "title": "怎样完成在线音域测试",
+      "body": "Use the site’s pitch detection tool on the homepage to complete a voice range test. Allow microphone access when prompted, sing steady comfortable notes gradually from low to high, and watch the detected notes appear in the result. A vocal range tester can only report pitches it detects clearly, so use a quiet room and stop before strain. If you prefer, enter notes manually; the tool displays your measured endpoints when you finish."
+    },
+    {
+      "id": "reading-endpoints",
+      "title": "如何读懂最低音与最高音",
+      "body": "The lowest and highest notes are the endpoints detected in this session, not a target you must reach or a diagnosis. Check whether each note was clear, comfortable, and repeatable. The span between those endpoints is your measured range; your useful singing range may be narrower and depends on control and comfort. A vocal range calculator can summarize the note span, but it cannot judge vocal quality or technique."
+    },
+    {
+      "id": "range-and-classification",
+      "title": "音域与声部分类的区别",
+      "body": "A range is a set of pitches you can produce; a voice part is a broader musical classification informed by range, tessitura, tone, and how the voice functions. Soprano, alto, tenor, and bass labels are approximate and overlap. Do not infer a definitive voice type from a vocal range test alone; use the result as one helpful observation."
+    },
+    {
+      "id": "test-factors",
+      "title": "测试结果受哪些因素影响",
+      "body": "Warm-up, fatigue, hydration, health, microphone distance, background noise, and how steadily you sustain a note can all affect pitch detection and the endpoints shown. Repeat the test under similar, comfortable conditions and compare relaxed results. Never force a note to make the displayed range wider."
+    },
+    {
+      "id": "test-faq",
+      "title": "常见测试问题",
+      "body": "If no notes appear, check that microphone permission is enabled, reduce room noise, and sing one steady note at a comfortable volume; manual note entry is another option. Results may differ between sessions because your voice and recording conditions vary. The online voice range test reports detected notes, not a medical assessment or a guaranteed voice-part label."
     }
   ],
   "faq": [
