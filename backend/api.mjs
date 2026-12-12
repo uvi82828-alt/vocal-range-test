@@ -34,7 +34,7 @@ export async function handleApi(request,env){
   }catch{return json({error:'storage_failed'},500)}
  }
  if(path==='/api/_site/events'&&request.method==='POST'){
-  if(!env.DB){try{const body=await request.json();if(typeof body?.name!=='string'||!body.name.startsWith('tool_'))return json({error:'invalid_event'},400);return json({ok:true,stored:false},202)}catch{return json({error:'invalid_event'},400)}}
+  if(!env.DB){try{const body=await request.json();if(typeof body?.name!=='string'||!/^[a-z][a-z0-9_]{1,39}$/.test(body.name)||typeof body.path!=='string'||!body.path.startsWith('/'))return json({error:'invalid_event'},400);return json({ok:true,stored:false},202)}catch{return json({error:'invalid_event'},400)}}
   try{
    const body=await request.json();
    const name=typeof body?.name==='string'?body.name:'';
