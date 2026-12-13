@@ -17,89 +17,47 @@
   ],
   "sections": [
     {
-      "id": "what-range-means",
-      "title": "What a vocal range result tells you",
-      "body": "A range result describes the notes detected during one test session. The lowest and highest notes are endpoints, not permanent limits, a measure of singing ability, or a diagnosis. Check whether each endpoint is clear, comfortable, and repeatable; a strained or breathy extreme is not a useful target. The span between endpoints is your measured range, while the notes you can sing with control and ease may cover a narrower, more useful area.",
-      "items": [
-        {
-          "title": "Lowest note",
-          "body": "The lowest pitch you can sing clearly and comfortably, rather than a breathy sound you can barely produce."
-        },
-        {
-          "title": "Highest note",
-          "body": "The highest pitch you can reach without strain. A brief strained note is not a reliable practice target."
-        },
-        {
-          "title": "Usable range",
-          "body": "Notes you can sing repeatedly with control and comfort matter more for choosing songs than an extreme endpoint."
-        }
-      ]
+      "id": "women-range-test",
+      "title": "What does a female vocal range test measure?",
+      "body": "A female vocal range test measures the lowest and highest pitches detected while you sing; it does not define what you can or should sing. Try the live pitch test, upload audio, or enter notes manually on this page, then focus on clear, comfortable results."
     },
     {
-      "id": "how-to-test",
-      "title": "Test comfortably and safely",
-      "body": "Warm up gently, then sing a relaxed note and move gradually lower and higher at a comfortable volume. Hold notes steadily rather than jumping straight to extremes. Do not push, shout, or repeat a note that causes discomfort; stop if your voice hurts or feels unusually tired. A second relaxed session on another day can help distinguish a repeatable range from a result affected by temporary conditions.",
-      "steps": [
-        {
-          "title": "Begin in an easy part of your voice",
-          "body": "Hum or sing a relaxed note, then explore gradually rather than reaching immediately for an extreme."
-        },
-        {
-          "title": "Keep only clear, comfortable notes in mind",
-          "body": "Move in small steps and stop before strain. Repeatable, controlled pitches are more useful than forced endpoints."
-        },
-        {
-          "title": "Compare relaxed sessions",
-          "body": "Testing on another day can show whether an endpoint is repeatable instead of a one-session fluctuation."
-        }
-      ]
+      "id": "group-range-not-personal-limit",
+      "title": "Group ranges do not replace your own result",
+      "body": "Published ranges for groups describe broad patterns, not personal limits. People vary, ranges overlap, and a measured endpoint is not a rule about your voice, identity, or repertoire. Use your own repeatable, comfortable notes rather than comparing yourself with an average."
     },
     {
-      "id": "reading-result",
-      "title": "Range, note names, and voice type",
-      "body": "Musical note names identify pitches, and octave numbers distinguish the same letter at different heights. A vocal range is the set of pitches you can produce; a voice type is a broader musical classification informed by range, tessitura, tone, and how the voice functions. Soprano, alto, tenor, and bass are approximate labels with overlapping ranges, not definitive conclusions from a test. Tessitura—the area where singing feels most sustainable—often matters more than the widest span. Use actual comfortable endpoints when considering repertoire, and treat any voice-type label only as context.",
-      "items": [
-        {
-          "title": "Use labels as context",
-          "body": "Voice-type names are broad guides, not a judgment of skill, identity, or the roles you may sing."
-        },
-        {
-          "title": "Prioritize tessitura",
-          "body": "For choosing repertoire, focus on the notes you can sing repeatedly with ease and control."
-        }
-      ]
+      "id": "comfortable-vs-extreme",
+      "title": "Comfortable notes and extreme notes are different",
+      "body": "Your comfortable range is the part you can sing with control and ease repeatedly. Your extreme endpoints are the lowest or highest notes detected in a session and may be affected by fatigue, warm-up, microphone conditions, or strain. Do not push to make a result wider; stop if singing hurts or feels unusually tiring."
     },
     {
-      "id": "test-factors",
-      "title": "Why results can vary",
-      "body": "Warm-up, fatigue, hydration, health, microphone distance, background noise, and how steadily you sustain a note can affect pitch detection and the endpoints shown. Compare results under similar, comfortable conditions. If a note is unclear or uncomfortable, do not force it to make the displayed range wider."
+      "id": "how-to-use-tool",
+      "title": "How to use the tool on this page",
+      "body": "Use the live pitch test, upload audio, or enter notes manually to measure and view your range. Test at a comfortable volume in a quiet setting, move gradually, and compare only clear, repeatable notes. The result is an observation, not a diagnosis or a definitive voice-type label."
     },
     {
-      "id": "test-faq",
-      "title": "Troubleshooting and common questions",
-      "body": "If no notes appear, check microphone permission, reduce room noise, and try one steady note at a comfortable volume. If a result differs between attempts, consider changes in your voice or testing conditions and compare relaxed sessions. The test reports detected pitches; it cannot diagnose vocal health or determine a definitive voice type."
+      "id": "female-range-faq-section",
+      "title": "Common questions",
+      "body": "A test does not determine a definitive voice type, and there is no single range every woman should have. Focus on notes that feel comfortable and repeatable; do not treat group averages or strained extremes as personal limits."
     }
   ],
   "faq": [
     {
-      "question": "What do the lowest and highest notes mean?",
-      "answer": "They are the endpoints detected in that session. Treat them as observations and focus on notes that are clear, comfortable, and repeatable."
+      "question": "What does a female vocal range test tell me?",
+      "answer": "It shows the pitches detected in that session. Use comfortable, clear, repeatable notes to understand your own range; it does not diagnose vocal health or determine your voice type."
     },
     {
-      "question": "Why might my result change between attempts?",
-      "answer": "Warm-up, fatigue, health, room noise, microphone distance, and note steadiness can affect detection. Compare relaxed tests under similar conditions."
+      "question": "Does a typical female vocal range limit what I can sing?",
+      "answer": "No. Group ranges are broad descriptions, not personal limits. Individual voices vary, and ranges overlap."
     },
     {
-      "question": "What can I try if no notes appear?",
-      "answer": "Check that microphone permission is enabled, reduce background noise, and sing one steady note at a comfortable volume. The homepage tool also offers manual note entry."
+      "question": "What is the difference between comfortable and extreme notes?",
+      "answer": "Comfortable notes are controlled and repeatable. Extreme endpoints may be brief or strained and should not be treated as reliable targets."
     },
     {
-      "question": "Does my range determine my voice type?",
-      "answer": "No. Voice-type labels are broad classifications; ranges overlap, and tessitura, tone, and vocal function also matter."
-    },
-    {
-      "question": "Should I sing as high or low as possible?",
-      "answer": "No. Explore gradually and stop before strain. A comfortable, clear note is more useful than an extreme produced with discomfort."
+      "question": "How can I test my range on this page?",
+      "answer": "Use the live pitch test, upload audio, or enter notes manually. Test gradually at a comfortable volume and stop if you feel pain or unusual fatigue."
     }
   ],
   "schema": {
