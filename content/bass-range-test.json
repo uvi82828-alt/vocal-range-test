@@ -1,0 +1,44 @@
+{
+  "title": "Bass Range Test: Find Your Comfortable Low Notes",
+  "description": "Test your comfortable low singing notes with live pitch detection. Prepare gently, descend gradually, and repeat clear notes without straining.",
+  "eyebrow": "Bass voice practice",
+  "h1": "Bass range test",
+  "heroText": "Use the live pitch test below to observe low notes you can produce comfortably and repeatably. Warm up gently, descend a little at a time, and stop before strain. A detected extreme is not a sustained singing target and this test does not assign a voice type.",
+  "ctas": [
+    { "label": "Take the free vocal range test", "href": "/", "primary": true },
+    { "label": "Read the vocal range guide", "href": "/vocal-range-test/" }
+  ],
+  "sections": [
+    {
+      "id": "prepare-gently",
+      "title": "Prepare gently before testing low notes",
+      "body": "Choose a quiet place and a comfortable speaking-to-singing volume. Begin with easy, familiar notes in the middle of your range; do not force a low sound or begin at your limit. The microphone test detects pitch in real time, while the optional recording remains off unless you choose it."
+    },
+    {
+      "id": "descend-gradually",
+      "title": "Descend gradually and repeat each note",
+      "body": "Move downward in small steps, pausing whenever a note feels unstable. A useful low-note observation is clear, comfortable, and reproducible: sing it again after a short pause under similar conditions. If it disappears, becomes breathy or strained, or causes discomfort, return to an easier note and stop if needed."
+    },
+    {
+      "id": "interpret-results",
+      "title": "Interpret the result as an observation, not a limit",
+      "body": "The tool reports pitches detected during a session, not a clinical assessment. A fleeting extreme may reflect microphone conditions, vocal preparation, fatigue, or detection error; do not treat it as a note to sustain. Compare repeated comfortable notes rather than chasing the lowest number. Results can vary from day to day and do not establish a permanent range."
+    },
+    {
+      "id": "voice-type-limit",
+      "title": "A bass range test does not infer voice type",
+      "body": "A low detected pitch alone cannot determine whether someone is a bass or any other voice type. Voice classification involves more than one endpoint, including comfortable tessitura and vocal characteristics assessed in context. This tool reports notes only; it does not diagnose vocal health or prescribe repertoire."
+    },
+    {
+      "id": "bass-test-faq",
+      "title": "Common questions",
+      "body": "Use the live test, audio upload, or manual note entry. Microphone access may be unavailable in some browsers; upload or manual entry offers an alternative.",
+      "items": [
+        { "title": "Should I keep pushing for a lower note?", "body": "No. Stop descending when notes feel forced, unstable, painful, or unusually tiring. A session's extreme is not a sustained target." },
+        { "title": "Does the lowest result prove I am a bass?", "body": "No. A single endpoint cannot determine voice type. This tool reports detected notes and does not classify voices." },
+        { "title": "Why repeat a low note?", "body": "Repeating a clear, relaxed note under similar conditions helps distinguish a comfortable, reproducible observation from a brief or uncertain detection." }
+      ]
+    }
+  ],
+  "faq": []
+}

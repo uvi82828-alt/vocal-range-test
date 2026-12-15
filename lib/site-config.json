@@ -116,6 +116,20 @@
       "lastModified": "2026-12-08"
     },
     {
+      "path": "/bass-range-test/",
+      "contentKey": "bass-range-test",
+      "title": "Bass Range Test: Find Your Comfortable Low Notes",
+      "description": "Test your comfortable low singing notes with live pitch detection. Prepare gently, descend gradually, and repeat clear notes without straining.",
+      "index": true,
+      "canonical": "/bass-range-test/",
+      "navLabel": "Bass Range Test",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "lastModified": "2026-12-15"
+    },
+    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Contact Vocal Range Test",
@@ -236,6 +250,10 @@
     {
       "label": "Pricing",
       "href": "/pricing/"
+    },
+    {
+      "label": "Bass Range Test",
+      "href": "/bass-range-test/"
     }
   ],
   "navGroups": [],
