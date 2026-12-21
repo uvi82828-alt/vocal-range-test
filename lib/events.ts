@@ -43,6 +43,19 @@ export function installShipsiteFunnel(track: typeof trackEvent) {
   const click = (event: Event) => {
     const target = event.target;
     if (!(target instanceof Element)) return;
+    const checkout = target.closest('[data-shipsite-checkout]');
+    if (checkout) {
+      const attrs: Record<string, string | number | boolean> = { ref };
+      const offer = checkout.getAttribute('data-shipsite-offer');
+      const tier = checkout.getAttribute('data-product');
+      if (offer) attrs.offer_id = offer;
+      if (tier) attrs.tier_id = tier;
+      try { track('checkout_open', attrs); } catch { /* tracking cannot block checkout */ }
+    }
+    const login = target.closest('[data-shipsite-google-login]');
+    if (login && login instanceof HTMLAnchorElement) {
+      try { track('login_request', { ref, method: 'google' }); } catch { /* tracking cannot block sign-in */ }
+    }
     const cta = target.closest('[data-shipsite-cta]');
     if (!cta) return;
     const attrs = ['moment', 'offer', 'variant'] as const;
