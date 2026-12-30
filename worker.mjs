@@ -1,3 +1,4 @@
+import {handleShipsiteAuth} from './lib/shipsite-auth.mjs';
 import {handleApi} from './backend/api.mjs';
 // CSP script-src (CSP_SCRIPT_SRC wrangler var):
 //   unset / anything else -> no script-src of either kind (the default). The
@@ -125,6 +126,8 @@ export default {
       canonicalUrl.port = "";
       return new Response(null, { status: request.method === "GET" || request.method === "HEAD" ? 301 : 308, headers: { Location: canonicalUrl.toString(), "Cache-Control": "public, max-age=3600" } });
     }
+    const authResponse = await handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID });
+    if (authResponse) return authResponse;
     const apiResponse = await handleApi(request, env);
     const response = apiResponse || await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
